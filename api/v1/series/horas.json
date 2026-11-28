@@ -4,7 +4,7 @@
   "source": "Instituto Nacional de Estadísticas (Chile)",
   "source_file": "horas.xlsx",
   "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/horas.xlsx?sfvrsn=d294ce0e_205",
-  "source_sha256": "3bb356169cbc2d3351db71ba26272e502cc22bc0df18d83d9c2b16c4f4c282ce",
+  "source_sha256": "95d5344ef3066f8b526dbfd40625390e5cd714cb710176ed35046d60b9a7652e",
   "frequency": "rolling_quarter",
   "observations": [
     {
@@ -2590,6 +2590,19 @@
       "source_sheet": "H",
       "indicator": "horas_efectivas_mas_45",
       "value": 865.534069847085,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "horas_efectivas_mas_45",
+      "value": 881.366241682444,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -5182,6 +5195,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "horas_efectivas_mas_45",
+      "value": 423.064163024265,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -7764,6 +7790,19 @@
       "source_sheet": "AS",
       "indicator": "horas_efectivas_mas_45",
       "value": 1266.45928203589,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "horas_efectivas_mas_45",
+      "value": 1304.43040470671,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -10356,6 +10395,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "horas_habituales_1_30",
+      "value": 852.965548978604,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -12938,6 +12990,19 @@
       "source_sheet": "M",
       "indicator": "horas_habituales_1_30",
       "value": 1144.8945975925,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "horas_habituales_1_30",
+      "value": 1154.48071177396,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -15530,6 +15595,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "horas_habituales_1_30",
+      "value": 2007.44626075256,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -18112,6 +18190,19 @@
       "source_sheet": "H",
       "indicator": "horas_habituales_31_44",
       "value": 3280.86000481299,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "horas_habituales_31_44",
+      "value": 3298.37796108942,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -20704,6 +20795,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "horas_habituales_31_44",
+      "value": 2354.10103501571,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -23286,6 +23390,19 @@
       "source_sheet": "AS",
       "indicator": "horas_habituales_31_44",
       "value": 5624.83735415907,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "horas_habituales_31_44",
+      "value": 5652.47899610513,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -25878,6 +25995,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "horas_habituales_45",
+      "value": 265.005728645643,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -28460,6 +28590,19 @@
       "source_sheet": "M",
       "indicator": "horas_habituales_45",
       "value": 170.349001935409,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "horas_habituales_45",
+      "value": 173.704560468298,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -31052,6 +31195,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "horas_habituales_45",
+      "value": 438.710289113941,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -33634,6 +33790,19 @@
       "source_sheet": "H",
       "indicator": "horas_habituales_mas_45",
       "value": 826.979076566204,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "horas_habituales_mas_45",
+      "value": 826.172497594699,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -36226,6 +36395,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "horas_habituales_mas_45",
+      "value": 397.343553433969,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -38808,6 +38990,19 @@
       "source_sheet": "AS",
       "indicator": "horas_habituales_mas_45",
       "value": 1205.80171214596,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "horas_habituales_mas_45",
+      "value": 1223.51605102867,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -41400,6 +41595,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "ocupados_declaran_horas",
+      "value": 5242.52173630837,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -43982,6 +44190,19 @@
       "source_sheet": "M",
       "indicator": "ocupados_declaran_horas",
       "value": 4038.04358445374,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "ocupados_declaran_horas",
+      "value": 4079.62986069193,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -46574,6 +46795,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "ocupados_declaran_horas",
+      "value": 9322.1515970003,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -49156,6 +49390,19 @@
       "source_sheet": "H",
       "indicator": "promedio_horas_efectivas_excluye_ausentes",
       "value": 39.5572106290185,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "promedio_horas_efectivas_excluye_ausentes",
+      "value": 39.7600210643066,
       "unit": "hours",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -51748,6 +51995,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "promedio_horas_efectivas_excluye_ausentes",
+      "value": 35.5357142656275,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -54330,6 +54590,19 @@
       "source_sheet": "AS",
       "indicator": "promedio_horas_efectivas_excluye_ausentes",
       "value": 37.7566515401012,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "promedio_horas_efectivas_excluye_ausentes",
+      "value": 37.9372554885073,
       "unit": "hours",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -56922,6 +57195,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "promedio_horas_efectivas_incluye_ausentes",
+      "value": 38.4820326201219,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -59504,6 +59790,19 @@
       "source_sheet": "M",
       "indicator": "promedio_horas_efectivas_incluye_ausentes",
       "value": 33.2030960388429,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "promedio_horas_efectivas_incluye_ausentes",
+      "value": 33.5456874955724,
       "unit": "hours",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -62096,6 +62395,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "promedio_horas_efectivas_incluye_ausentes",
+      "value": 36.3217522638924,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -64678,6 +64990,19 @@
       "source_sheet": "H",
       "indicator": "promedio_horas_habituales",
       "value": 40.3770817369446,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "promedio_horas_habituales",
+      "value": 40.3877274480105,
       "unit": "hours",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -67270,6 +67595,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "promedio_horas_habituales",
+      "value": 36.2081587572388,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -69852,6 +70190,19 @@
       "source_sheet": "AS",
       "indicator": "promedio_horas_habituales",
       "value": 38.5590112589714,
+      "unit": "hours",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "promedio_horas_habituales",
+      "value": 38.5586332675241,
       "unit": "hours",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -72444,6 +72795,19 @@
       "quality": "poco_fiable"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "tiempo_parcial_no_declara_voluntariedad",
+      "value": 18.1138005693506,
+      "unit": "thousand_persons",
+      "quality_code": "a",
+      "quality": "poco_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -75026,6 +75390,19 @@
       "source_sheet": "M",
       "indicator": "tiempo_parcial_no_declara_voluntariedad",
       "value": 15.6878782554749,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "tiempo_parcial_no_declara_voluntariedad",
+      "value": 14.3849831919323,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -77618,6 +77995,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "tiempo_parcial_no_declara_voluntariedad",
+      "value": 32.4987837612829,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -80200,6 +80590,19 @@
       "source_sheet": "H",
       "indicator": "tiempo_parcial_voluntario",
       "value": 517.226261235433,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "tiempo_parcial_voluntario",
+      "value": 522.107519671289,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -82792,6 +83195,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "tiempo_parcial_voluntario",
+      "value": 771.189069268666,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -85374,6 +85790,19 @@
       "source_sheet": "AS",
       "indicator": "tiempo_parcial_voluntario",
       "value": 1289.89161163472,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "tiempo_parcial_voluntario",
+      "value": 1293.29658893995,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"

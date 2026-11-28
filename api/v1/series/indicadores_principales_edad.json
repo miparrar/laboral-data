@@ -4,7 +4,7 @@
   "source": "Instituto Nacional de Estadísticas (Chile)",
   "source_file": "indicadores_principales_edad.xlsx",
   "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_edad.xlsx?sfvrsn=3fc0d55f_36",
-  "source_sha256": "66b445e228ab9fca4d7f740b2952b41f9c8ce1ab31c4cdf02fcbefaf0b2c4f90",
+  "source_sha256": "5ecd55132b72fae337201e5908119181a8c58eb2c1823b078df821dd9a23ce1e",
   "frequency": "rolling_quarter",
   "observations": [
     {
@@ -2789,6 +2789,20 @@
       "age_group": "15-24",
       "indicator": "buscan_primera_vez",
       "value": 53.400179245069,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "buscan_primera_vez",
+      "value": 56.3944451426797,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -5580,6 +5594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "buscan_primera_vez",
+      "value": 24.5968434723368,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -8361,6 +8389,20 @@
       "age_group": "35-44",
       "indicator": "buscan_primera_vez",
       "value": 5.00477004651279,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "buscan_primera_vez",
+      "value": 6.36323698227253,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -11152,6 +11194,20 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "buscan_primera_vez",
+      "value": 3.80122040463248,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -13933,6 +13989,20 @@
       "age_group": "55-64",
       "indicator": "buscan_primera_vez",
       "value": 3.15235390723877,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "buscan_primera_vez",
+      "value": 2.45387309904465,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -16724,6 +16794,20 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "buscan_primera_vez",
+      "value": 0.564101420464969,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -19505,6 +19589,20 @@
       "age_group": "15-24",
       "indicator": "cesantes",
       "value": 123.756064949821,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "cesantes",
+      "value": 129.429812694409,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -22296,6 +22394,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "cesantes",
+      "value": 287.619258319086,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -25077,6 +25189,20 @@
       "age_group": "35-44",
       "indicator": "cesantes",
       "value": 200.62461761946,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "cesantes",
+      "value": 207.928500583993,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -27868,6 +27994,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "cesantes",
+      "value": 167.607070400355,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -30649,6 +30789,20 @@
       "age_group": "55-64",
       "indicator": "cesantes",
       "value": 107.953397540007,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "cesantes",
+      "value": 116.439026163214,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -33440,6 +33594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "cesantes",
+      "value": 33.0937731976327,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -36221,6 +36389,20 @@
       "age_group": "15-24",
       "indicator": "desocupados",
       "value": 177.15624419489,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "desocupados",
+      "value": 185.824257837089,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -39012,6 +39194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "desocupados",
+      "value": 312.216101791423,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -41793,6 +41989,20 @@
       "age_group": "35-44",
       "indicator": "desocupados",
       "value": 205.629387665973,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "desocupados",
+      "value": 214.291737566265,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -44584,6 +44794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "desocupados",
+      "value": 171.408290804988,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -47365,6 +47589,20 @@
       "age_group": "55-64",
       "indicator": "desocupados",
       "value": 111.105751447246,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "desocupados",
+      "value": 118.892899262259,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -50156,6 +50394,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "desocupados",
+      "value": 33.6578746180977,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -52937,6 +53189,20 @@
       "age_group": "15-24",
       "indicator": "fuera_fuerza_trabajo",
       "value": 1810.8662562487,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "fuera_fuerza_trabajo",
+      "value": 1805.00446628758,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -55728,6 +55994,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "fuera_fuerza_trabajo",
+      "value": 516.569499972852,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -58509,6 +58789,20 @@
       "age_group": "35-44",
       "indicator": "fuera_fuerza_trabajo",
       "value": 462.534640002299,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "fuera_fuerza_trabajo",
+      "value": 446.159789490502,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -61300,6 +61594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "fuera_fuerza_trabajo",
+      "value": 487.128625899882,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -64081,6 +64389,20 @@
       "age_group": "55-64",
       "indicator": "fuera_fuerza_trabajo",
       "value": 746.559391413041,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "fuera_fuerza_trabajo",
+      "value": 717.606273368109,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -66872,6 +67194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "fuera_fuerza_trabajo",
+      "value": 2350.92464511011,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -69653,6 +69989,20 @@
       "age_group": "15-24",
       "indicator": "fuerza_trabajo",
       "value": 726.39374507449,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "fuerza_trabajo",
+      "value": 732.047533743716,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -72444,6 +72794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "fuerza_trabajo",
+      "value": 2533.95550007943,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -75225,6 +75589,20 @@
       "age_group": "35-44",
       "indicator": "fuerza_trabajo",
       "value": 2665.05436288127,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "fuerza_trabajo",
+      "value": 2685.95421060539,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -78016,6 +78394,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "fuerza_trabajo",
+      "value": 2155.76737420871,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -80797,6 +81189,20 @@
       "age_group": "55-64",
       "indicator": "fuerza_trabajo",
       "value": 1590.54061055475,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "fuerza_trabajo",
+      "value": 1620.90072670226,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -83588,6 +83994,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "fuerza_trabajo",
+      "value": 658.662355000486,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -86369,6 +86789,20 @@
       "age_group": "15-24",
       "indicator": "inactivos_habituales",
       "value": 1596.43884313145,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "inactivos_habituales",
+      "value": 1609.06819462023,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -89160,6 +89594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "inactivos_habituales",
+      "value": 364.077201614282,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -91941,6 +92389,20 @@
       "age_group": "35-44",
       "indicator": "inactivos_habituales",
       "value": 309.101154142651,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "inactivos_habituales",
+      "value": 302.100991083298,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -94732,6 +95194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "inactivos_habituales",
+      "value": 343.433993538322,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -97513,6 +97989,20 @@
       "age_group": "55-64",
       "indicator": "inactivos_habituales",
       "value": 565.334800766964,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "inactivos_habituales",
+      "value": 549.333353681758,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -100304,6 +100794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "inactivos_habituales",
+      "value": 2181.41999121394,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -103085,6 +103589,20 @@
       "age_group": "15-24",
       "indicator": "inactivos_iniciadores",
       "value": 4.39245905495811,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "inactivos_iniciadores",
+      "value": 4.45532777120886,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -105876,6 +106394,20 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "inactivos_iniciadores",
+      "value": 10.275231315313,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -108657,6 +109189,20 @@
       "age_group": "35-44",
       "indicator": "inactivos_iniciadores",
       "value": 15.4141898687744,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "inactivos_iniciadores",
+      "value": 13.5288708528118,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -111448,6 +111994,20 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "inactivos_iniciadores",
+      "value": 7.37188174360707,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -114229,6 +114789,20 @@
       "age_group": "55-64",
       "indicator": "inactivos_iniciadores",
       "value": 10.5986423697945,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "inactivos_iniciadores",
+      "value": 9.29635028668519,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -117020,6 +117594,20 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "inactivos_iniciadores",
+      "value": 3.6025065747073,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -119801,6 +120389,20 @@
       "age_group": "15-24",
       "indicator": "inactivos_potenciales",
       "value": 210.034954062292,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "inactivos_potenciales",
+      "value": 191.480943896135,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -122592,6 +123194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "inactivos_potenciales",
+      "value": 142.217067043258,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -125373,6 +125989,20 @@
       "age_group": "35-44",
       "indicator": "inactivos_potenciales",
       "value": 138.019295990874,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "inactivos_potenciales",
+      "value": 130.529927554392,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -128164,6 +128794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "inactivos_potenciales",
+      "value": 136.322750617953,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -130945,6 +131589,20 @@
       "age_group": "55-64",
       "indicator": "inactivos_potenciales",
       "value": 170.625948276283,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "inactivos_potenciales",
+      "value": 158.976569399666,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -133736,6 +134394,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "inactivos_potenciales",
+      "value": 165.90214732147,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -136517,6 +137189,20 @@
       "age_group": "15-24",
       "indicator": "ocupados",
       "value": 549.2375008796,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "ocupados",
+      "value": 546.223275906628,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -139308,6 +139994,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "ocupados",
+      "value": 2221.73939828801,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -142089,6 +142789,20 @@
       "age_group": "35-44",
       "indicator": "ocupados",
       "value": 2459.4249752153,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "ocupados",
+      "value": 2471.66247303913,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -144880,6 +145594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "ocupados",
+      "value": 1984.35908340372,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -147661,6 +148389,20 @@
       "age_group": "55-64",
       "indicator": "ocupados",
       "value": 1479.43485910751,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "ocupados",
+      "value": 1502.00782744,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -150452,6 +151194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "ocupados",
+      "value": 625.004480382388,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -153233,6 +153989,20 @@
       "age_group": "15-24",
       "indicator": "poblacion_edad_trabajar",
       "value": 2537.26000132319,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "poblacion_edad_trabajar",
+      "value": 2537.05200003129,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -156024,6 +156794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "poblacion_edad_trabajar",
+      "value": 3050.52500005228,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -158805,6 +159589,20 @@
       "age_group": "35-44",
       "indicator": "poblacion_edad_trabajar",
       "value": 3127.58900288357,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "poblacion_edad_trabajar",
+      "value": 3132.1140000959,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -161596,6 +162394,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "poblacion_edad_trabajar",
+      "value": 2642.89600010859,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -164377,6 +165189,20 @@
       "age_group": "55-64",
       "indicator": "poblacion_edad_trabajar",
       "value": 2337.10000196779,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "poblacion_edad_trabajar",
+      "value": 2338.50700007037,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -167168,6 +167994,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "poblacion_edad_trabajar",
+      "value": 3009.5870001106,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -169949,6 +170789,20 @@
       "age_group": "15-24",
       "indicator": "tasa_desocupacion",
       "value": 24.3884594816718,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "tasa_desocupacion",
+      "value": 25.3841792057924,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -172740,6 +173594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "tasa_desocupacion",
+      "value": 12.3212937946873,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -175521,6 +176389,20 @@
       "age_group": "35-44",
       "indicator": "tasa_desocupacion",
       "value": 7.71576709766102,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "tasa_desocupacion",
+      "value": 7.97823494980451,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -178312,6 +179194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "tasa_desocupacion",
+      "value": 7.95114968598616,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -181093,6 +181989,20 @@
       "age_group": "55-64",
       "indicator": "tasa_desocupacion",
       "value": 6.98540802479066,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "tasa_desocupacion",
+      "value": 7.33498957114711,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -183884,6 +184794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "tasa_desocupacion",
+      "value": 5.11003465775312,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -186665,6 +187589,20 @@
       "age_group": "15-24",
       "indicator": "tasa_ocupacion",
       "value": 21.6468749987455,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "tasa_ocupacion",
+      "value": 21.5298415602002,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -189456,6 +190394,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "tasa_ocupacion",
+      "value": 72.8313781480214,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -192237,6 +193189,20 @@
       "age_group": "35-44",
       "indicator": "tasa_ocupacion",
       "value": 78.6364504078944,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "tasa_ocupacion",
+      "value": 78.9135540074037,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -195028,6 +195994,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "tasa_ocupacion",
+      "value": 75.0827532873858,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -197809,6 +198789,20 @@
       "age_group": "55-64",
       "indicator": "tasa_ocupacion",
       "value": 63.3021632733666,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "tasa_ocupacion",
+      "value": 64.2293492127586,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -200600,6 +201594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "tasa_ocupacion",
+      "value": 20.7671178922364,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -203381,6 +204389,20 @@
       "age_group": "15-24",
       "indicator": "tasa_participacion",
       "value": 28.6290622441403,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "15-24",
+      "age_group": "15-24",
+      "indicator": "tasa_participacion",
+      "value": 28.854258160049,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -206172,6 +207194,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "25-34",
+      "age_group": "25-34",
+      "indicator": "tasa_participacion",
+      "value": 83.066209915867,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -208953,6 +209989,20 @@
       "age_group": "35-44",
       "indicator": "tasa_participacion",
       "value": 85.211143805153,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "35-44",
+      "age_group": "35-44",
+      "indicator": "tasa_participacion",
+      "value": 85.7553144784372,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -211744,6 +212794,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "45-54",
+      "age_group": "45-54",
+      "indicator": "tasa_participacion",
+      "value": 81.5683770424615,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -214530,6 +215594,20 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "55-64",
+      "age_group": "55-64",
+      "indicator": "tasa_participacion",
+      "value": 69.3134861966839,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -217311,6 +218389,20 @@
       "age_group": "65+",
       "indicator": "tasa_participacion",
       "value": 21.561126560101,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-09",
+      "anio": 2026,
+      "trimestre_movil": "Ago - Oct",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "65-Más",
+      "age_group": "65+",
+      "indicator": "tasa_participacion",
+      "value": 21.8854731554955,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
