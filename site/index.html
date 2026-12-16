@@ -153,7 +153,7 @@
     <section id="datos" class="wrap">
       <div class="section-head">
         <div><div class="eyebrow teal">01 / Explorar</div><h2>Conjuntos disponibles</h2></div>
-        <p>Cada colección incluye observaciones, dimensiones y notas de calidad. El catálogo y los archivos JSON son públicos.</p>
+        <p>El catálogo describe los tabulados. Cada serie tiene su propio JSON de valores y notas.</p>
       </div>
       <div id="datasets-grid" class="grid" aria-live="polite">
         <article class="card">
@@ -175,24 +175,16 @@
         </div>
         <div class="terminal" aria-label="Ejemplo de uso con R">
           <div class="terminal-head"><span>R · tidyverse</span><button id="copy-code" type="button">Copiar</button></div>
-          <pre><code id="r-code">library(dplyr)
-library(jsonlite)
+          <pre><code id="r-code">source(paste0(
+  "https://raw.githubusercontent.com/",
+  "miparrar/laboral-data/main/R/cliente_api.R"
+))
 
-url &lt;- paste0(
-  "https://miparrar.github.io/",
-  "laboral-data/api/v1/series/",
-  "indicadores_principales.json"
-)
-
-serie &lt;- fromJSON(url)$observations
-
-desocupacion &lt;- serie |&gt;
-  filter(
-    indicator == "tasa_desocupacion",
-    region == "nacional",
-    sex == "total"
-  ) |&gt;
-  arrange(period)</code></pre>
+desocupacion &lt;- laboral_obtener(
+  "indicadores_principales/tasa_desocupacion",
+  region = "nacional",
+  sexo = "total"
+)</code></pre>
         </div>
       </div>
     </section>
@@ -263,7 +255,10 @@ desocupacion &lt;- serie |&gt;
           addText(card, "h3", headings[dataset.id] || dataset.title);
           addText(card, "p", format.format(m.observations) + " registros · " + m.first_period + " a " + m.last_period + " · " + dataset.indicators.length + " indicador(es)", "card-meta");
           var links = addText(card, "div", "", "card-links");
-          link(links, "Consultar JSON →", base + dataset.path, false);
+          if (dataset.series && dataset.series.length) {
+            var key = dataset.series[0].series_key.split("/").map(encodeURIComponent).join("/");
+            link(links, "Ver una serie JSON →", base + "series/" + key + ".json", false);
+          }
           link(links, "Excel del INE ↗", m.source_url, true);
           var details = document.createElement("details");
           details.className = "details";

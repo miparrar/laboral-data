@@ -157,3 +157,45 @@ stopifnot(
 )
 
 message("Pruebas del cliente API y trazabilidad completadas.")
+
+# Consulta selectiva sobre la publicación compacta: sólo se lee el archivo pedido.
+.laboral_api <- "api/v1/"
+seleccion <- laboral_obtener(
+  "indicadores_principales/tasa_desocupacion",
+  region = "nacional", sexo = "total", actualizar = TRUE
+)
+key <- "indicadores_principales/tasa_desocupacion/nacional/total"
+ficha <- dplyr::filter(laboral_series(), .data$series_key == key)
+stopifnot(
+  identical(ficha$path, paste0("series/", key, ".json")),
+  identical(grep("^table:series/.+/.+\\.json$", ls(.laboral_cache), value = TRUE),
+            paste0("table:", ficha$path)),
+  nrow(seleccion) == ficha$observations,
+  all(seleccion$source_sheet == ficha$source_sheet),
+  nrow(laboral_leer(edad = "65+", serie = "indicadores_principales_edad")) > 0L,
+  nrow(laboral_leer(region = "desconocida")) == 0L
+)
+
+# Preserva huecos, etiquetas originales y una nota aun si el valor está ausente.
+source("R/indicadores_principales.R")
+calendar <- c("2026-01" = "Dic - Feb", "2026-02" = "Ene - Mar", "2026-03" = "Feb - Abr")
+metadata <- list(
+  first_period = "2026-01", last_period = "2026-03", observations = 2L,
+  region = "nacional", sex = "total", source_sheet = "AS",
+  indicator = "indicador", unit = "percent"
+)
+original <- tibble::tibble(
+  period = c("2026-01", "2026-03"), trimestre_movil = c("Dic - Feb", "Feb-Abr"),
+  value = c(1, NA_real_), quality_code = c(NA_character_, "b")
+)
+payload <- ip_payload(original, calendar)
+decoded <- .laboral_expandir(
+  jsonlite::fromJSON(jsonlite::toJSON(payload, auto_unbox = TRUE, na = "null")),
+  metadata, as.list(calendar)
+)
+stopifnot(
+  identical(decoded[names(original)], original),
+  identical(decoded$quality, c("sin_advertencia", "sin_dato")),
+  is.null(ip_payload(original[1L, ], calendar)$flags)
+)
+message("Consulta selectiva y reconstrucción del formato compacto validadas.")
