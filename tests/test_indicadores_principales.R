@@ -131,16 +131,20 @@ if (file.exists(rama_path)) {
 }
 
 # Contrato de publicación: un catálogo con inventario por serie.
+source("R/cliente_api.R")
+.laboral_api <- "api/v1/"
 catalog <- jsonlite::fromJSON("api/v1/catalog.json", simplifyVector = FALSE)
 sources <- names(yaml::read_yaml("config/fuentes.yml")$sources)
 catalog_ids <- vapply(catalog$datasets, function(x) x$id, character(1))
-stopifnot(identical(catalog$schema_version, 2L), setequal(catalog_ids, sources))
+stopifnot(identical(catalog$schema_version, 3L), setequal(catalog_ids, sources))
 for (id in sources) {
   entry <- purrr::detect(catalog$datasets, ~ identical(.x$id, id))
   config <- yaml::read_yaml(paste0("config/", id, ".yml"))
-  file <- file.path("api/v1", entry$path)
-  stopifnot(file.exists(file), identical(entry$status, "ok"))
-  observations <- jsonlite::fromJSON(file, simplifyVector = FALSE)
+  paths <- file.path("api/v1/series", paste0(
+    vapply(entry$series, function(series) series$series_key, character(1)), ".json"
+  ))
+  stopifnot(all(file.exists(paths)), identical(entry$status, "ok"))
+  observations <- laboral_leer(id)
   specs <- vapply(config$indicators, function(x) x$id, character(1))
   series_index <- dplyr::bind_rows(entry$series)
   original <- if ("branch" %in% names(series_index)) {
@@ -148,13 +152,12 @@ for (id in sources) {
   } else series_index$indicator
   indice <- match(original, specs)
   stopifnot(
-    identical(observations$id, id),
+    all(observations$source_dataset == id),
     identical(entry$parser_version, 6L),
-    identical(observations$source_file,
-              yaml::read_yaml("config/fuentes.yml")$sources[[id]]$file),
-    identical(observations$source_file, entry$source_file),
-    identical(observations$source_url, entry$source_url),
-    identical(observations$source_sha256, entry$source_sha256),
+    identical(entry$source_file, yaml::read_yaml("config/fuentes.yml")$sources[[id]]$file),
+    all(observations$source_file == entry$source_file),
+    all(observations$source_url == entry$source_url),
+    all(observations$source_sha256 == entry$source_sha256),
     setequal(unlist(entry$source_sheets), names(ip_sheet_map(config))),
     all(series_index$source_sheet %in% names(ip_sheet_map(config))),
     !anyNA(indice),
@@ -168,12 +171,13 @@ for (id in sources) {
           series_index$last_valid_period <= series_index$last_period),
     sum(series_index$observations) == entry$observations,
     sum(series_index$valid_observations) <= entry$observations,
-    length(observations$observations) == entry$observations,
+    nrow(observations) == entry$observations,
+    sum(!is.na(observations$value)) == sum(series_index$valid_observations),
+    all(is.na(observations$value) == (observations$quality == "sin_dato")),
     min(series_index$first_period) == entry$first_period,
     max(series_index$last_period) == entry$last_period,
     setequal(vapply(entry$indicators, function(x) x$id, character(1)),
-             unique(vapply(observations$observations,
-                           function(x) x$indicator, character(1)))),
+             unique(observations$indicator)),
     all(vapply(entry$indicators, function(x)
       !is.null(x$analysis$measurement_type) &&
       length(x$analysis$allowed) >= 1L, logical(1))),

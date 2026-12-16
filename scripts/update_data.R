@@ -7,7 +7,7 @@ sources <- yaml::read_yaml("config/fuentes.yml")$sources
 # aunque los archivos originales del INE mantengan su SHA-256.
 build_files <- c(
   "R/indicadores_principales.R", "R/redundancias.R", "scripts/update_data.R",
-  "config/analisis.yml", paste0("config/", names(sources), ".yml")
+  "config/fuentes.yml", "config/analisis.yml", paste0("config/", names(sources), ".yml")
 )
 build_sha256 <- digest::digest(paste(vapply(build_files, function(path) {
   paste(readLines(path, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
@@ -43,14 +43,17 @@ datasets <- purrr::imap(sources, function(source, id) {
 
 catalog_path <- "api/v1/catalog.json"
 if (file.exists(catalog_path)) {
-  previous <- jsonlite::fromJSON(catalog_path, simplifyVector = FALSE)$datasets
-  unchanged <- purrr::every(names(datasets), function(id) {
-    old <- purrr::detect(previous, ~ identical(.x$id, id))
+  previous <- jsonlite::fromJSON(catalog_path, simplifyVector = FALSE)
+  unchanged <- identical(previous$schema_version, 3L) && purrr::every(names(datasets), function(id) {
+    old <- purrr::detect(previous$datasets, ~ identical(.x$id, id))
     !is.null(old) &&
       identical(old$source_sha256, datasets[[id]]$hash) &&
       identical(old$parser_version, 6L) &&
       identical(old$build_sha256, build_sha256) &&
-      file.exists(file.path("api/v1/series", paste0(id, ".json")))
+      length(old$series) > 0L &&
+      all(file.exists(file.path("api/v1/series", paste0(
+        vapply(old$series, function(s) s$series_key, character(1)), ".json"
+      ))))
   })
   if (unchanged) {
     message("Sin cambios en las fuentes (SHA-256 coincide); no se reescriben los JSON.")

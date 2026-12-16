@@ -116,7 +116,8 @@ laboral_series <- function() {
       titulo = ds$title,
       archivo = .laboral_fuente(ds),
       fuente_url = ds$source_url,
-      path = ds$path,
+      path = if (is.null(ds$path))
+        paste0("series/", .data$series_key, ".json") else ds$path,
       .before = 1L
     )
   }))
@@ -125,9 +126,8 @@ laboral_series <- function() {
   }
   definiciones <- laboral_metadata() |>
     dplyr::select(
-      .data$tabulado, .data$indicador, .data$descripcion,
-      .data$definicion, .data$sinonimos, .data$tipo_medida,
-      .data$analisis, .data$advertencias
+      "tabulado", "indicador", "descripcion", "definicion",
+      "sinonimos", "tipo_medida", "analisis", "advertencias"
     )
   dplyr::left_join(
     series, definiciones,
@@ -186,25 +186,95 @@ laboral_describir <- function(series_id) {
   x[match(series_id, x$series_id), , drop = FALSE]
 }
 
-.laboral_datos <- function(serie, actualizar = FALSE) {
+.laboral_expandir <- function(payload, metadata, calendar) {
+  # Una carga vacía conserva los tipos y dimensiones para consultas sin filas.
+  period <- character()
+  if (!is.null(payload)) {
+    period <- payload$periods
+    if (is.null(period)) {
+      dates <- names(calendar)
+      bounds <- match(c(metadata$first_period, metadata$last_period), dates)
+      period <- if (anyNA(bounds)) character() else
+        dates[seq.int(bounds[[1L]], bounds[[2L]])]
+    }
+    if (length(period) != metadata$observations ||
+        length(period) != length(payload$values)) {
+      stop("La serie y su catálogo no coinciden: ", metadata$series_key,
+           call. = FALSE)
+    }
+  }
+  n <- length(period)
+  value <- as.double(payload$values)
+  quarters <- unname(as.character(calendar[period]))
+  overrides <- unlist(payload$quarters)
+  if (length(overrides)) {
+    quarters[as.integer(names(overrides)) + 1L] <- unname(overrides)
+  }
+
+  notes <- rep(NA_character_, n)
+  for (code in names(payload$flags)) {
+    notes[payload$flags[[code]] + 1L] <- code
+  }
+  datos <- tibble::tibble(
+    period = period,
+    anio = as.integer(substr(period, 1L, 4L)),
+    trimestre_movil = quarters,
+    region = rep(metadata$region, n),
+    sex = rep(metadata$sex, n),
+    source_sheet = rep(metadata$source_sheet, n),
+    age_group = if (!is.null(metadata$age_group)) rep(metadata$age_group, n),
+    indicator = rep(metadata$indicator, n),
+    value = value,
+    unit = rep(metadata$unit, n),
+    quality_code = notes,
+    quality = dplyr::case_when(
+      is.na(value) ~ "sin_dato",
+      is.na(notes) ~ "sin_advertencia",
+      notes == "a" ~ "poco_fiable",
+      notes == "b" ~ "no_fiable"
+    ),
+    branch = if (!is.null(metadata$branch)) rep(metadata$branch, n)
+  )
+  datos
+}
+
+.laboral_datos <- function(serie, actualizar = FALSE, filtros = list()) {
   .laboral_validar_texto(serie, "serie")
-  disponibles <- c("indicadores_principales", "complementarios", "horas",
-                   "indicadores_principales_edad", "rama")
+  catalogo <- .laboral_request("catalog.json")
+  disponibles <- vapply(catalogo$datasets, function(x) x$id, character(1))
   if (length(serie) != 1L || !serie %in% disponibles) {
     stop("Tabulado no disponible. Usa laboral_catalogo().", call. = FALSE)
   }
 
-  respuesta <- .laboral_request(
-    paste0("series/", serie, ".json"), simplify = TRUE, actualizar = actualizar
-  )
-  if (!is.data.frame(respuesta$observations)) {
-    stop("La respuesta no contiene observaciones tabulares.", call. = FALSE)
-  }
+  metadata <- catalogo$datasets[[match(serie, disponibles)]]
+  if (isTRUE(catalogo$schema_version >= 3L)) {
+    inventario <- dplyr::bind_rows(metadata$series)
+    seleccion <- .laboral_filtrar(inventario, filtros)
+    fichas <- metadata$series[match(seleccion$series_key, inventario$series_key)]
+    datos <- if (length(fichas)) {
+      dplyr::bind_rows(lapply(fichas, function(ficha) {
+        payload <- .laboral_request(
+          paste0("series/", ficha$series_key, ".json"), simplify = TRUE,
+          actualizar = actualizar
+        )
+        .laboral_expandir(payload, ficha, metadata$periods)
+      }))
+    } else .laboral_expandir(NULL, metadata$series[[1L]], metadata$periods)
+    respuesta <- metadata
+  } else {
+    respuesta <- .laboral_request(
+      paste0("series/", serie, ".json"), simplify = TRUE, actualizar = actualizar
+    )
+    if (!is.data.frame(respuesta$observations)) {
+      stop("La respuesta no contiene observaciones tabulares.", call. = FALSE)
+    }
 
-  datos <- tibble::as_tibble(respuesta$observations)
-  if (!"source_sheet" %in% names(datos)) {
-    # La API anterior no publicaba hojas; no se infiere una hoja inexistente.
-    datos$source_sheet <- NA_character_
+    datos <- tibble::as_tibble(respuesta$observations)
+    if (!"source_sheet" %in% names(datos)) {
+      # La API anterior no publicaba hojas; no se infiere una hoja inexistente.
+      datos$source_sheet <- NA_character_
+    }
+    datos <- .laboral_filtrar(datos, filtros)
   }
 
   dplyr::mutate(
@@ -256,22 +326,26 @@ laboral_obtener <- function(series_id, desde = NULL, hasta = NULL,
                             rama = NULL, actualizar = FALSE) {
   .laboral_validar_texto(series_id, "series_id")
   ids <- unique(series_id)
+  .laboral_request("catalog.json", actualizar = actualizar)
   laboral_describir(ids) # Comprueba códigos contra el catálogo vigente.
 
-  # Una sola descarga por tabulado, incluso al solicitar varios indicadores.
-  tabulados <- unique(sub("/.*$", "", ids))
-  fuentes <- stats::setNames(
-    lapply(tabulados, .laboral_datos, actualizar = actualizar),
-    tabulados
-  )
+  # Selecciona en el catálogo antes de descargar observaciones. Las dimensiones
+  # de una selección mixta se filtran después de combinar los tabulados.
+  por_tabulado <- split(sub("^[^/]+/", "", ids), sub("/.*$", "", ids))
+  dimensiones <- list(region = region, sex = sexo, age_group = edad, branch = rama)
+  catalogo <- .laboral_request("catalog.json")$datasets
+  names(catalogo) <- vapply(catalogo, function(ds) ds$id, character(1))
+  fuentes <- lapply(stats::setNames(names(por_tabulado), names(por_tabulado)), function(tabulado) {
+    comunes <- intersect(names(dimensiones), names(catalogo[[tabulado]]$series[[1L]]))
+    filtros <- c(list(indicator = por_tabulado[[tabulado]]), dimensiones[comunes])
+    .laboral_datos(tabulado, actualizar = actualizar, filtros = filtros)
+  })
   datos <- dplyr::bind_rows(lapply(ids, function(id) {
     partes <- strsplit(id, "/", fixed = TRUE)[[1L]]
     dplyr::filter(fuentes[[partes[[1L]]]], .data$indicator == partes[[2L]])
   }))
 
-  datos <- .laboral_filtrar(datos, list(
-    region = region, sex = sexo, age_group = edad, branch = rama
-  ))
+  datos <- .laboral_filtrar(datos, dimensiones)
   .laboral_fechas(datos, desde = desde, hasta = hasta)
 }
 
@@ -280,8 +354,8 @@ laboral_leer <- function(serie = "indicadores_principales",
                          indicador = NULL, region = NULL, sexo = NULL,
                          edad = NULL, rama = NULL, actualizar = FALSE,
                          desde = NULL, hasta = NULL) {
-  datos <- .laboral_datos(serie, actualizar = actualizar)
-  datos <- .laboral_filtrar(datos, list(
+  .laboral_request("catalog.json", actualizar = actualizar)
+  datos <- .laboral_datos(serie, actualizar = actualizar, filtros = list(
     indicator = indicador, region = region, sex = sexo,
     age_group = edad, branch = rama
   ))

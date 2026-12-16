@@ -112,11 +112,9 @@ laboral_depurar_redundancias <- function(
 
 #' Comprobar los JSON publicados sin descargar nuevamente los Excel.
 laboral_auditar_publicadas <- function(root = "api/v1") {
-  archivos <- list.files(file.path(root, "series"), pattern = "\\.json$",
-                        full.names = TRUE)
-  if (!length(archivos)) stop("No hay series JSON en ", root, call. = FALSE)
-  datasets <- stats::setNames(lapply(archivos, function(path) {
-    tibble::as_tibble(jsonlite::fromJSON(path)$observations)
-  }), sub("\\.json$", "", basename(archivos)))
+  source("R/cliente_api.R", local = TRUE)
+  .laboral_api <- paste0(root, "/")
+  ids <- laboral_catalogo()$serie
+  datasets <- stats::setNames(lapply(ids, .laboral_datos), ids)
   laboral_resumen_redundancias(datasets)
 }

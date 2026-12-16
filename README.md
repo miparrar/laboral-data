@@ -6,15 +6,15 @@ De este modo buscamos hacer más accesible esta información para contribuir a c
 
 Los datos conservan tanto el valor de cada estimación como las notas de calidad estadística publicadas por el INE, que permiten distinguir estimaciones sin advertencia de calidad, poco fiables y no fiables, de acuerdo con el [Estándar para la evaluación de la calidad de las estimaciones en encuestas de hogares](https://www.ine.gob.cl/docs/default-source/institucionalidad/buenas-pr%C3%A1cticas/clasificaciones-y-estandares/est%C3%A1ndar-evaluaci%C3%B3n-de-calidad-de-estimaciones-publicaci%C3%B3n-27022020.pdf).
 
-La metadata se construye a partir de los tabulados originales y sus definiciones. Está pensada para facilitar la exploración de los datos y su integración con sistemas agénticos. Cada observación mantiene, además, la referencia al archivo y la hoja de Excel de la que proviene.
+La metadata se construye a partir de los tabulados originales y sus definiciones. Está pensada para facilitar la exploración de los datos y su integración con sistemas agénticos. El catálogo conserva la referencia al archivo y a la hoja de Excel de cada serie.
 
 ## Datos disponibles
 
-- [Indicadores principales](https://miparrar.github.io/laboral-data/api/v1/series/indicadores_principales.json): ocupación, desocupación y participación; nacional por sexo y regiones.
-- [Indicadores complementarios](https://miparrar.github.io/laboral-data/api/v1/series/complementarios.json): presión laboral, subutilización y fuerza de trabajo potencial; nacional por sexo y regiones.
-- [Horas trabajadas](https://miparrar.github.io/laboral-data/api/v1/series/horas.json): jornadas y promedios de horas habituales y efectivas; nacional por sexo.
-- [Ocupación por rama](https://miparrar.github.io/laboral-data/api/v1/series/rama.json): ocupados por actividad económica; nacional por sexo y regiones.
-- [Indicadores por edad](https://miparrar.github.io/laboral-data/api/v1/series/indicadores_principales_edad.json): indicadores principales en seis tramos de edad; total nacional.
+- **Indicadores principales**: ocupación, desocupación y participación; nacional por sexo y regiones.
+- **Indicadores complementarios**: presión laboral, subutilización y fuerza de trabajo potencial; nacional por sexo y regiones.
+- **Horas trabajadas**: jornadas y promedios de horas habituales y efectivas; nacional por sexo.
+- **Ocupación por rama**: ocupados por actividad económica; nacional por sexo y regiones.
+- **Indicadores por edad**: indicadores principales en seis tramos de edad; total nacional.
 
 Todas las series incluyen trimestre móvil y notas de calidad. Los indicadores repetidos entre tabulados se publican una sola vez por período y cobertura estadística: la tasa de desocupación general, la fuerza de trabajo y los totales de ocupados y desocupados se consultan en **indicadores principales**. El total de ocupados por rama tampoco se duplica: el desglose por actividad permanece en **rama** y el total se obtiene desde principales. Los indicadores por edad se mantienen porque aportan un desglose diferente. `no_sabe_no_responde` no es una actividad económica. Consulta el [catálogo](https://miparrar.github.io/laboral-data/api/v1/catalog.json) para identificar indicadores, unidades, dimensiones y análisis admitidos.
 
@@ -137,17 +137,18 @@ Los ejemplos devuelven **tibbles** y mantienen las notas de calidad. Recuerda qu
 
 ### Trazabilidad
 
-Cada observación conserva `source_sheet`, el **nombre exacto de la hoja** procesada del Excel original. El JSON de cada tabulado identifica también `source_file` (archivo Excel), `source_url` (enlace oficial del INE) y `source_sha256` (huella del archivo descargado). El cliente R incorpora esos metadatos como columnas, de modo que se puede volver desde una estimación al tabulado y la hoja de origen.
+El catálogo identifica el tabulado, la hoja y las columnas de Excel de cada serie. También registra el nombre, URL y SHA-256 de cada archivo original. El cliente R reúne esta información con las observaciones y devuelve las mismas columnas de trazabilidad.
 
-También puedes leer directamente los JSON, sin utilizar el cliente:
+### JSON de una serie
 
-```r
-respuesta <- jsonlite::fromJSON(
-  "https://miparrar.github.io/laboral-data/api/v1/series/indicadores_principales.json"
-)
+Desde el esquema 3 del catálogo, cada `series_key` identifica un archivo en `series/<series_key>.json`. Por ejemplo, la [tasa nacional de desocupación](https://miparrar.github.io/laboral-data/api/v1/series/indicadores_principales/tasa_desocupacion/nacional/total.json).
 
-datos <- tibble::as_tibble(respuesta$observations)
-```
+- `values` contiene los valores en orden cronológico. `null` representa un valor ausente.
+- El calendario `periods` del tabulado relaciona cada período con su etiqueta en Excel. Usa los períodos entre `first_period` y `last_period`, inclusive. Si la serie trae su propio vector `periods`, usa ese vector para respetar los saltos.
+- `flags` aparece cuando hay notas de calidad. Cada código del INE (`a` o `b`) lista las posiciones que marca, con índice desde cero. Un valor ausente puede conservar una nota original.
+- `quarters` aparece si alguna etiqueta de trimestre difiere del calendario del tabulado. Sus claves son las posiciones de esas etiquetas, con índice desde cero.
+
+El cliente R detecta el esquema automáticamente. Para integraciones que leían `series/<tabulado>.json` y su campo `observations`, consulta el catálogo y usa la ruta por `series_key`.
 
 ## Calendario oficial de publicaciones
 

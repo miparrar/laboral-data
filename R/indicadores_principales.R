@@ -257,17 +257,44 @@ ip_series_catalogo <- function(data, config, dataset_id) {
             unlist(resultado[i, dims, drop = FALSE], use.names = FALSE)),
           collapse = "/")
   }, character(1))
-  resultado <- dplyr::relocate(resultado, .data$series_key, .before = 1L)
+  resultado <- dplyr::relocate(resultado, "series_key", .before = 1L)
   if (anyDuplicated(resultado$series_key) || sum(resultado$observations) != nrow(data)) {
     stop("Inventario de series incompleto o con claves duplicadas.", call. = FALSE)
   }
   resultado
 }
 
+# Las posiciones de flags y excepciones corresponden al vector values.
+ip_payload <- function(data, calendar) {
+  periods <- names(calendar)
+  range <- periods[seq.int(match(data$period[[1L]], periods),
+                           match(tail(data$period, 1L), periods))]
+  payload <- list(values = I(data$value))
+  if (!identical(data$period, range)) payload$periods <- I(data$period)
+
+  notes <- which(!is.na(data$quality_code))
+  if (length(notes)) {
+    flags <- split(notes - 1L, data$quality_code[notes])
+    payload$flags <- lapply(flags, I)
+  }
+
+  overrides <- which(data$trimestre_movil != unname(calendar[data$period]))
+  if (length(overrides)) {
+    payload$quarters <- stats::setNames(
+      as.list(data$trimestre_movil[overrides]), as.character(overrides - 1L)
+    )
+  }
+  payload
+}
+
 # Publicación conjunta de tabulados que comparten el mismo contrato JSON.
-ip_publish <- function(datasets, root = "api/v1") {
-  dir.create(file.path(root, "series"), recursive = TRUE, showWarnings = FALSE)
-  updated_at <- format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
+ip_publish <- function(datasets, root = "api/v1",
+                       updated_at = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")) {
+  dir.create(root, recursive = TRUE, showWarnings = FALSE)
+  staged <- tempfile(".publish-", tmpdir = root)
+  dir.create(file.path(staged, "series"), recursive = TRUE)
+  on.exit(unlink(staged, recursive = TRUE), add = TRUE)
+
   catalogs <- list()
   reglas_analisis <- yaml::read_yaml("config/analisis.yml")
 
@@ -275,7 +302,6 @@ ip_publish <- function(datasets, root = "api/v1") {
     entry <- datasets[[id]]
     data <- entry$data
     config <- entry$config
-    series_path <- paste0("series/", id, ".json")
     originales <- if (is.null(config$public_indicators)) {
       config$indicators
     } else config$public_indicators
@@ -285,23 +311,29 @@ ip_publish <- function(datasets, root = "api/v1") {
     publicados <- lapply(publicados, ip_analisis_indicador,
                          datos = data, reglas = reglas_analisis)
 
-    series <- list(
-      schema_version = 1L, id = id,
-      source = "Instituto Nacional de Estadísticas (Chile)",
-      source_file = entry$source_file,
-      source_url = entry$source_url,
-      source_sha256 = entry$hash,
-      frequency = "rolling_quarter",
-      observations = data
-    )
-    jsonlite::write_json(
-      series, file.path(root, series_path), pretty = TRUE,
-      auto_unbox = TRUE, dataframe = "rows", na = "null", digits = NA
-    )
-
     series_index <- ip_series_catalogo(data, config, id)
+    calendar <- data |>
+      dplyr::arrange(.data$period) |>
+      dplyr::distinct(.data$period, .keep_all = TRUE) |>
+      dplyr::select("period", "trimestre_movil") |>
+      tibble::deframe()
+
+    keys <- intersect(c("indicator", "region", "sex", "age_group", "branch"),
+                      names(series_index))
+    series_data <- data |>
+      dplyr::inner_join(series_index[c(keys, "series_key")], by = keys) |>
+      dplyr::arrange(.data$period) |>
+      dplyr::group_by(.data$series_key)
+
+    dplyr::group_walk(series_data, function(rows, key) {
+      path <- file.path(staged, "series", paste0(key$series_key, ".json"))
+      dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
+      jsonlite::write_json(ip_payload(rows, calendar), path,
+                           auto_unbox = TRUE, na = "null", digits = NA)
+    })
+
     catalogs[[length(catalogs) + 1L]] <- list(
-      id = id, title = entry$title, path = series_path,
+      id = id, title = entry$title,
       frequency = "rolling_quarter",
       source_file = entry$source_file,
       source_url = entry$source_url,
@@ -314,6 +346,7 @@ ip_publish <- function(datasets, root = "api/v1") {
       status = "ok",
       source_sheets = names(ip_sheet_map(config)),
       indicators = publicados,
+      periods = as.list(calendar),
       series = series_index,
       dimension_labels = if (identical(config$dimension_from_indicator, "branch"))
         list(branch = lapply(Filter(function(x) x$id %in% unique(data$branch),
@@ -329,19 +362,35 @@ ip_publish <- function(datasets, root = "api/v1") {
   }
   jsonlite::write_json(
     list(
-      schema_version = 2L,
+      schema_version = 3L,
       updated_at = updated_at,
       sdmx_mapping = list(
         series_key = c("indicator", "region", "sex", "age_group", "branch"),
         time_dimension = "period",
         primary_measure = "value",
-        observation_attributes = c("quality_code", "quality"),
+        observation_attributes = "flags",
         series_attributes = c("unit", "source_sheet")
       ),
       datasets = catalogs
     ),
-    file.path(root, "catalog.json"), pretty = TRUE, auto_unbox = TRUE,
+    file.path(staged, "catalog.json"), pretty = TRUE, auto_unbox = TRUE,
     dataframe = "rows", na = "null", digits = NA
   )
+  # Los archivos anteriores se sustituyen juntos después de generar el catálogo.
+  series_path <- file.path(root, "series")
+  backup <- file.path(staged, "previous-series")
+  had_series <- dir.exists(series_path)
+  if (had_series && !file.rename(series_path, backup)) {
+    stop("No se pudieron respaldar las series anteriores.", call. = FALSE)
+  }
+  if (!file.rename(file.path(staged, "series"), series_path)) {
+    if (had_series) file.rename(backup, series_path)
+    stop("No se pudieron publicar las series.", call. = FALSE)
+  }
+  if (!file.rename(file.path(staged, "catalog.json"), file.path(root, "catalog.json"))) {
+    unlink(series_path, recursive = TRUE)
+    if (had_series) file.rename(backup, series_path)
+    stop("No se pudo publicar el catálogo.", call. = FALSE)
+  }
   invisible(catalogs)
 }
