@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # Fuente única: archivos YAML versionados en laboral-data.
-# Cron diario sólo dispara la verificación; la fecha y hora oficial mandan.
+# El cron se genera desde la agenda; la fecha y hora oficial mandan.
 calendar_base <- "config/calendario_ene"
 now <- as.POSIXct(Sys.time(), tz = "America/Santiago")
 year <- as.integer(format(now, "%Y", tz = "America/Santiago"))
@@ -60,3 +60,8 @@ message(sprintf(
   if (due) paste(names(due_by_source)[due_by_source], collapse = ", ") else "ninguno",
   due
 ))
+
+if ("--require-current" %in% commandArgs(trailingOnly = TRUE) && due) {
+  stop("Los tabulados INE aún no alcanzan el período esperado: ", expected,
+       call. = FALSE)
+}

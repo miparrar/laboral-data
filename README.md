@@ -153,6 +153,8 @@ datos <- tibble::as_tibble(respuesta$observations)
 
 El calendario de **Empleo Nacional** del INE se mantiene en este repositorio. Cada año conserva la fecha y hora oficial de publicación, el trimestre móvil y su período correspondiente (mes central).
 
+- [Calendario 2027, fuente YAML](config/calendario_ene/2027.yaml).
+- [Calendario 2027 en JSON](https://miparrar.github.io/laboral-data/api/v1/calendario/2027.json).
 - [Calendario 2026, fuente YAML](config/calendario_ene/2026.yaml).
 - [Calendario 2026 en JSON](https://miparrar.github.io/laboral-data/api/v1/calendario/2026.json).
 - [Índice de años disponibles](https://miparrar.github.io/laboral-data/api/v1/calendario/index.json).
@@ -176,7 +178,7 @@ El YAML es la **fuente única** para mantener las fechas; el JSON se genera auto
 
 Los archivos Excel originales se descargan desde el [INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion), se procesan y validan con R y se publican mediante GitHub Pages. Se preservan notas de calidad, hashes SHA-256 y versiones de procesamiento. Los Excel se respaldan en GitHub Releases.
 
-La actualización sigue el calendario oficial ENE versionado aquí. Los trimestres móviles son períodos superpuestos, no observaciones mensuales independientes.
+El disparador programado se genera desde el calendario anual más reciente (`make schedule`). Se ejecuta únicamente en las fechas de publicación, 2 minutos después de la hora del INE, y vuelve a comprobar tres horas después si aún faltan datos. Usa la zona `America/Santiago`. El calendario de ejecución se valida contra el YAML en CI. Al incorporar una agenda nueva, después de la última publicación del año anterior, ejecutar `make schedule` y versionar juntos la agenda y el workflow. Se mantiene la ejecución manual para recuperar publicaciones omitidas o retrasadas. La actualización sigue el calendario oficial ENE versionado aquí. Los trimestres móviles son períodos superpuestos, no observaciones mensuales independientes.
 
 ## Ejecución local
 
