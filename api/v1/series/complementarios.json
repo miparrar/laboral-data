@@ -4,7 +4,7 @@
   "source": "Instituto Nacional de Estadísticas (Chile)",
   "source_file": "complementarios.xlsx",
   "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/complementarios.xlsx?sfvrsn=513dfbba_203",
-  "source_sha256": "14ce9f85043440d0c57d16e715d18ee6c045f9202f1e4ca6b0a083cf468050a4",
+  "source_sha256": "8b649a6a7049a0aa15731357fbc2f7843ac412c3579aa30f3ca50c656a9849b6",
   "frequency": "rolling_quarter",
   "observations": [
     {
@@ -2603,6 +2603,19 @@
       "source_sheet": "AN",
       "indicator": "deseo_trabajar",
       "value": 43.0226524570184,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "deseo_trabajar",
+      "value": 41.0817811165063,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -5208,6 +5221,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "deseo_trabajar",
+      "value": 120.721631590222,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -7803,6 +7829,19 @@
       "source_sheet": "AP",
       "indicator": "deseo_trabajar",
       "value": 7.94474370192365,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "deseo_trabajar",
+      "value": 8.40313871826336,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -10408,6 +10447,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "deseo_trabajar",
+      "value": 37.2694657057158,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -13003,6 +13055,19 @@
       "source_sheet": "AI",
       "indicator": "deseo_trabajar",
       "value": 5.56816108884183,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "deseo_trabajar",
+      "value": 5.07490954687222,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -15608,6 +15673,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "deseo_trabajar",
+      "value": 144.184672270665,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -18203,6 +18281,19 @@
       "source_sheet": "CO",
       "indicator": "deseo_trabajar",
       "value": 86.7050979789347,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "deseo_trabajar",
+      "value": 88.7681555427975,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -20808,6 +20899,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "deseo_trabajar",
+      "value": 72.1337892104409,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -23403,6 +23507,19 @@
       "source_sheet": "LR",
       "indicator": "deseo_trabajar",
       "value": 48.4023257742825,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "deseo_trabajar",
+      "value": 50.7709897621482,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -26008,6 +26125,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "deseo_trabajar",
+      "value": 12.480632950328,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -28603,6 +28733,19 @@
       "source_sheet": "ML",
       "indicator": "deseo_trabajar",
       "value": 171.286825452623,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "deseo_trabajar",
+      "value": 167.44763449121,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -31208,6 +31351,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "deseo_trabajar",
+      "value": 476.787243776342,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -33803,6 +33959,19 @@
       "source_sheet": "H",
       "indicator": "deseo_trabajar",
       "value": 612.028179450598,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "deseo_trabajar",
+      "value": 615.537545008576,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -36408,6 +36577,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "deseo_trabajar",
+      "value": 990.176138193586,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -39003,6 +39185,19 @@
       "source_sheet": "AS",
       "indicator": "deseo_trabajar",
       "value": 1581.47813053415,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "deseo_trabajar",
+      "value": 1605.71368320216,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -41608,6 +41803,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "deseo_trabajar",
+      "value": 68.4574043844336,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -44203,6 +44411,19 @@
       "source_sheet": "LI",
       "indicator": "deseo_trabajar",
       "value": 113.077803570148,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "deseo_trabajar",
+      "value": 113.034256936042,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -46808,6 +47029,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "deseo_trabajar",
+      "value": 32.0641139243428,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -49403,6 +49637,19 @@
       "source_sheet": "VA",
       "indicator": "deseo_trabajar",
       "value": 157.066347473988,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "deseo_trabajar",
+      "value": 167.033863275833,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -52008,6 +52255,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 420.514793952962,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -54603,6 +54863,19 @@
       "source_sheet": "AR",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 559.450507904931,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 567.953639775384,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -57208,6 +57481,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 139.068146567475,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -59803,6 +60089,19 @@
       "source_sheet": "AT",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 188.096918275727,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 186.681036224436,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -62408,6 +62707,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 64.2005802710863,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -65003,6 +65315,19 @@
       "source_sheet": "BI",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 891.473019931637,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 896.024772152415,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -67608,6 +67933,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 479.125019061589,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -70203,6 +70541,19 @@
       "source_sheet": "LL",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 490.684914332184,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 486.0617387109,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -72808,6 +73159,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 232.463451712037,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -75403,6 +75767,19 @@
       "source_sheet": "MA",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 115.009649375326,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 114.820444378211,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -78008,6 +78385,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 662.01000548144,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -80603,6 +80993,19 @@
       "source_sheet": "RM",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 4904.17877684202,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 4921.36230014859,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -83208,6 +83611,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 6244.56837644739,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -85803,6 +86219,19 @@
       "source_sheet": "M",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 5128.00542942074,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 5152.17312499153,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -88408,6 +88837,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 11396.7415014389,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -91003,6 +91445,19 @@
       "source_sheet": "NB",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 285.120294828663,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 286.752989264763,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -93608,6 +94063,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 573.857336692636,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -96203,6 +96671,19 @@
       "source_sheet": "TA",
       "indicator": "fuerza_trabajo_ampliada",
       "value": 227.591361004098,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 229.186400264631,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -98808,6 +99289,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "fuerza_trabajo_ampliada",
+      "value": 1136.65884678036,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -101403,6 +101897,19 @@
       "source_sheet": "AN",
       "indicator": "fuerza_trabajo_potencial",
       "value": 31.0330769853286,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 28.359148241509,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -104008,6 +104515,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 80.9976123534415,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -106603,6 +107123,19 @@
       "source_sheet": "AP",
       "indicator": "fuerza_trabajo_potencial",
       "value": 8.46204444027195,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 7.72371114766067,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -109208,6 +109741,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 20.6991583647805,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -111808,6 +112354,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 2.90463932857115,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -114403,6 +114962,19 @@
       "source_sheet": "BI",
       "indicator": "fuerza_trabajo_potencial",
       "value": 98.106414525565,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 98.038261876747,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -117008,6 +117580,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 42.6078508218861,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -119603,6 +120188,19 @@
       "source_sheet": "LL",
       "indicator": "fuerza_trabajo_potencial",
       "value": 49.6241819286424,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 45.0624328710202,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -122208,6 +122806,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 29.7580385843332,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -124803,6 +125414,19 @@
       "source_sheet": "MA",
       "indicator": "fuerza_trabajo_potencial",
       "value": 9.251870714865,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 9.77761646207458,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -127408,6 +128032,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 91.6399807618564,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -130003,6 +130640,19 @@
       "source_sheet": "RM",
       "indicator": "fuerza_trabajo_potencial",
       "value": 243.941167295631,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 253.673811532078,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -132608,6 +133258,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 391.165269348905,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -135203,6 +135866,19 @@
       "source_sheet": "M",
       "indicator": "fuerza_trabajo_potencial",
       "value": 532.884128784039,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 532.930752792771,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -137808,6 +138484,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 924.096022141676,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -140403,6 +141092,19 @@
       "source_sheet": "NB",
       "indicator": "fuerza_trabajo_potencial",
       "value": 36.4331087736607,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 38.5202308258459,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -143008,6 +143710,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 61.73038416509,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -145603,6 +146318,19 @@
       "source_sheet": "TA",
       "indicator": "fuerza_trabajo_potencial",
       "value": 15.0901593915982,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 13.4105397981339,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -148208,6 +148936,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "fuerza_trabajo_potencial",
+      "value": 99.1926050066479,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -150803,6 +151544,19 @@
       "source_sheet": "AN",
       "indicator": "iniciadores_disponibles",
       "value": 0.940028766771784,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.631138099906203,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -153408,6 +154162,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.578852536125579,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -156003,6 +156770,19 @@
       "source_sheet": "AP",
       "indicator": "iniciadores_disponibles",
       "value": 0.373794552635802,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.464988384068361,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -158608,6 +159388,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.757079818221363,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -161203,6 +161996,19 @@
       "source_sheet": "AI",
       "indicator": "iniciadores_disponibles",
       "value": 0.0486933940861915,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.140135702433614,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -163808,6 +164614,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "iniciadores_disponibles",
+      "value": 2.55629931818445,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -166403,6 +167222,19 @@
       "source_sheet": "CO",
       "indicator": "iniciadores_disponibles",
       "value": 0.357935634677002,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.495064911466806,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -169008,6 +169840,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "iniciadores_disponibles",
+      "value": 3.12354078777179,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -171603,6 +172448,19 @@
       "source_sheet": "LR",
       "indicator": "iniciadores_disponibles",
       "value": 0.555280469213901,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.495973178495636,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -174208,6 +175066,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.633379179071143,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -176803,6 +177674,19 @@
       "source_sheet": "ML",
       "indicator": "iniciadores_disponibles",
       "value": 2.70236638924229,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "iniciadores_disponibles",
+      "value": 2.85677139508473,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -179408,6 +180292,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "iniciadores_disponibles",
+      "value": 10.2819311607302,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -182003,6 +182900,19 @@
       "source_sheet": "H",
       "indicator": "iniciadores_disponibles",
       "value": 18.0697266403005,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "iniciadores_disponibles",
+      "value": 18.0861853482713,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -184608,6 +185518,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "iniciadores_disponibles",
+      "value": 12.1469908738319,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -187203,6 +188126,19 @@
       "source_sheet": "AS",
       "indicator": "iniciadores_disponibles",
       "value": 29.5386615292498,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "iniciadores_disponibles",
+      "value": 30.2331762221032,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -189808,6 +190744,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.825972875495532,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -192403,6 +193352,19 @@
       "source_sheet": "LI",
       "indicator": "iniciadores_disponibles",
       "value": 3.94673538259488,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "iniciadores_disponibles",
+      "value": 3.10362168389857,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -195008,6 +195970,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "iniciadores_disponibles",
+      "value": 0.834867099429875,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -197603,6 +198578,19 @@
       "source_sheet": "VA",
       "indicator": "iniciadores_disponibles",
       "value": 1.95659670585684,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "iniciadores_disponibles",
+      "value": 2.45356009171935,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -200208,6 +201196,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 19.9347007418742,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -202803,6 +203804,19 @@
       "source_sheet": "AR",
       "indicator": "ocupados_buscaron_empleo",
       "value": 45.2391708580361,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 48.4035237759106,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -205408,6 +206422,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 2.53223625110985,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -208003,6 +209030,19 @@
       "source_sheet": "AT",
       "indicator": "ocupados_buscaron_empleo",
       "value": 18.3699690518654,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 18.3116907405448,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -210608,6 +211648,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 4.71797288461631,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -213203,6 +214256,19 @@
       "source_sheet": "BI",
       "indicator": "ocupados_buscaron_empleo",
       "value": 56.6225879425277,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 58.825819578205,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -215808,6 +216874,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 38.359430240507,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -218408,6 +219487,19 @@
       "quality": "poco_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 16.3955492970715,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -221003,6 +222095,19 @@
       "source_sheet": "LR",
       "indicator": "ocupados_buscaron_empleo",
       "value": 24.9773948895281,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 26.5679587499558,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -223608,6 +224713,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 9.13632784939072,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -226203,6 +227321,19 @@
       "source_sheet": "ML",
       "indicator": "ocupados_buscaron_empleo",
       "value": 40.5022756411088,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 38.9838778884109,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -228808,6 +229939,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 387.164902102108,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -231403,6 +232547,19 @@
       "source_sheet": "H",
       "indicator": "ocupados_buscaron_empleo",
       "value": 453.371583944386,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 449.231698207806,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -234008,6 +235165,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 387.44153877231,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -236603,6 +237773,19 @@
       "source_sheet": "AS",
       "indicator": "ocupados_buscaron_empleo",
       "value": 817.694722168471,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 836.673236980116,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -239208,6 +240391,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 30.1741871830275,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -241803,6 +242999,19 @@
       "source_sheet": "LI",
       "indicator": "ocupados_buscaron_empleo",
       "value": 38.6109907636992,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 36.5346309870835,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -244408,6 +245617,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 19.8953560556761,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -247003,6 +248225,19 @@
       "source_sheet": "VA",
       "indicator": "ocupados_buscaron_empleo",
       "value": 79.9484949595178,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "ocupados_buscaron_empleo",
+      "value": 80.7350726546248,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -249608,6 +250843,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "su1",
+      "value": 7.43703493833822,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -252203,6 +253451,19 @@
       "source_sheet": "AR",
       "indicator": "su1",
       "value": 9.51097119222692,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "su1",
+      "value": 10.2045932548188,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -254808,6 +256069,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "su1",
+      "value": 6.91228837555653,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -257403,6 +258677,19 @@
       "source_sheet": "AT",
       "indicator": "su1",
       "value": 9.4583431343286,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "su1",
+      "value": 9.14698131865366,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -260008,6 +261295,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "su1",
+      "value": 4.3476520475162,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -262603,6 +263903,19 @@
       "source_sheet": "BI",
       "indicator": "su1",
       "value": 10.7314151543818,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "su1",
+      "value": 11.1300663160174,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -265208,6 +266521,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "su1",
+      "value": 8.22213678651359,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -267803,6 +269129,19 @@
       "source_sheet": "LL",
       "indicator": "su1",
       "value": 8.4703356293463,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "su1",
+      "value": 8.37805155730465,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -270408,6 +271747,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "su1",
+      "value": 10.0471207022094,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -273003,6 +274355,19 @@
       "source_sheet": "MA",
       "indicator": "su1",
       "value": 6.97157310970865,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "su1",
+      "value": 6.98597980031317,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -275608,6 +276973,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "su1",
+      "value": 10.6377613981963,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -278203,6 +279581,19 @@
       "source_sheet": "RM",
       "indicator": "su1",
       "value": 10.7308245817588,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "su1",
+      "value": 10.1556552769995,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -280808,6 +282199,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "su1",
+      "value": 9.47299699625598,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -283403,6 +284807,19 @@
       "source_sheet": "M",
       "indicator": "su1",
       "value": 10.9006201868363,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "su1",
+      "value": 10.4800388066892,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -286008,6 +287425,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "su1",
+      "value": 9.91717991169267,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -288603,6 +290033,19 @@
       "source_sheet": "NB",
       "indicator": "su1",
       "value": 11.84915686159,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "su1",
+      "value": 10.5203256214028,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -291208,6 +292651,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "su1",
+      "value": 10.9108552585378,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -293803,6 +295259,19 @@
       "source_sheet": "TA",
       "indicator": "su1",
       "value": 8.70074853710487,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "su1",
+      "value": 8.91024779763503,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -296408,6 +297877,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "su1",
+      "value": 10.3638938686291,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -299003,6 +300485,19 @@
       "source_sheet": "AN",
       "indicator": "su2",
       "value": 10.6100486688188,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "su2",
+      "value": 11.1980783169695,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -301608,6 +303103,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "su2",
+      "value": 22.4498036882554,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -304203,6 +305711,19 @@
       "source_sheet": "AP",
       "indicator": "su2",
       "value": 8.7301728217701,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "su2",
+      "value": 8.87575976531123,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -306808,6 +308329,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "su2",
+      "value": 16.9819338577198,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -309403,6 +310937,19 @@
       "source_sheet": "AI",
       "indicator": "su2",
       "value": 10.4839343616412,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "su2",
+      "value": 9.57176315759951,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -312008,6 +313555,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "su2",
+      "value": 16.8682222229528,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -314603,6 +316163,19 @@
       "source_sheet": "CO",
       "indicator": "su2",
       "value": 19.3949701723508,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "su2",
+      "value": 17.5287191014302,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -317208,6 +318781,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "su2",
+      "value": 12.2811845621455,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -319803,6 +321389,19 @@
       "source_sheet": "LR",
       "indicator": "su2",
       "value": 22.8502454053377,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "su2",
+      "value": 21.9188988557653,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -322408,6 +324007,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "su2",
+      "value": 10.5243201327884,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -325003,6 +326615,19 @@
       "source_sheet": "ML",
       "indicator": "su2",
       "value": 18.5715761746254,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "su2",
+      "value": 16.6728655960798,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -327608,6 +329233,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "su2",
+      "value": 15.755505591641,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -330203,6 +331841,19 @@
       "source_sheet": "H",
       "indicator": "su2",
       "value": 15.075949791498,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "su2",
+      "value": 14.6580767066932,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -332808,6 +334459,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "su2",
+      "value": 18.4211544000896,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -335403,6 +337067,19 @@
       "source_sheet": "AS",
       "indicator": "su2",
       "value": 16.7755576483193,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "su2",
+      "value": 16.317883482887,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -338008,6 +339685,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "su2",
+      "value": 20.7349436203696,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -340603,6 +342293,19 @@
       "source_sheet": "LI",
       "indicator": "su2",
       "value": 19.6705931342996,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "su2",
+      "value": 17.8657712161342,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -343208,6 +344911,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "su2",
+      "value": 15.5811754975656,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -345803,6 +347519,19 @@
       "source_sheet": "VA",
       "indicator": "su2",
       "value": 16.743940835933,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "su2",
+      "value": 17.5522017569081,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -348408,6 +350137,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "su3",
+      "value": 13.679399976632,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -351003,6 +352745,19 @@
       "source_sheet": "AR",
       "indicator": "su3",
       "value": 23.1660480076785,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "su3",
+      "value": 23.0105919091143,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -353608,6 +355363,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "su3",
+      "value": 12.082290376231,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -356203,6 +357971,19 @@
       "source_sheet": "AT",
       "indicator": "su3",
       "value": 19.8740537828046,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "su3",
+      "value": 19.2207470296102,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -358808,6 +360589,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "su3",
+      "value": 8.67526981296005,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -361403,6 +363197,19 @@
       "source_sheet": "BI",
       "indicator": "su3",
       "value": 20.5554037588225,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "su3",
+      "value": 20.8537414891379,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -364008,6 +365815,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "su3",
+      "value": 16.3838009638732,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -366603,6 +368423,19 @@
       "source_sheet": "LL",
       "indicator": "su3",
       "value": 17.7269575142449,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "su3",
+      "value": 16.8722562485871,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -369208,6 +371041,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "su3",
+      "value": 21.5621405180187,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -371803,6 +373649,19 @@
       "source_sheet": "MA",
       "indicator": "su3",
       "value": 14.4551797728979,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "su3",
+      "value": 14.9066547291831,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -374408,6 +376267,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "su3",
+      "value": 23.0078974361708,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -377003,6 +378875,19 @@
       "source_sheet": "RM",
       "indicator": "su3",
       "value": 15.1712065184603,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "su3",
+      "value": 14.7867220386962,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -379608,6 +381493,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "su3",
+      "value": 15.1436882880462,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -382203,6 +384101,19 @@
       "source_sheet": "M",
       "indicator": "su3",
       "value": 20.1595115902136,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "su3",
+      "value": 19.7398092280897,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -384808,6 +386719,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "su3",
+      "value": 17.2214761174458,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -387403,6 +389327,19 @@
       "source_sheet": "NB",
       "indicator": "su3",
       "value": 23.1132068601408,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "su3",
+      "value": 22.5403492665709,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -390008,6 +391945,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "su3",
+      "value": 20.4942600147192,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -392603,6 +394553,19 @@
       "source_sheet": "TA",
       "indicator": "su3",
       "value": 14.7542307555441,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "su3",
+      "value": 14.2402444540749,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -395208,6 +397171,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "su3",
+      "value": 18.1861519674491,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -397803,6 +399779,19 @@
       "source_sheet": "AN",
       "indicator": "su4",
       "value": 17.1348769010291,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "su4",
+      "value": 17.1868018942466,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -400408,6 +402397,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "su4",
+      "value": 33.5094752862333,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -403003,6 +405005,19 @@
       "source_sheet": "AP",
       "indicator": "su4",
       "value": 14.2777415443942,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "su4",
+      "value": 13.9367124528577,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -405608,6 +407623,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "su4",
+      "value": 26.1869614972222,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -408203,6 +410231,19 @@
       "source_sheet": "AI",
       "indicator": "su4",
       "value": 14.7086827830123,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "su4",
+      "value": 13.6630254489479,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -410808,6 +412849,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "su4",
+      "value": 25.9640589155118,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -413403,6 +415457,19 @@
       "source_sheet": "CO",
       "indicator": "su4",
       "value": 26.2367272714094,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "su4",
+      "value": 24.8627632314956,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -416008,6 +418075,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "su4",
+      "value": 20.4135326105172,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -418603,6 +420683,19 @@
       "source_sheet": "LR",
       "indicator": "su4",
       "value": 32.2123671107033,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "su4",
+      "value": 31.9141923242441,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -421208,6 +423301,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "su4",
+      "value": 18.14368517847,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -423803,6 +425909,19 @@
       "source_sheet": "ML",
       "indicator": "su4",
       "value": 30.7422616240013,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "su4",
+      "value": 28.2075809787613,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -426408,6 +428527,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "su4",
+      "value": 20.0979255749282,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -429003,6 +431135,19 @@
       "source_sheet": "H",
       "indicator": "su4",
       "value": 20.4404801857507,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "su4",
+      "value": 20.0039700333945,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -431608,6 +433753,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "su4",
+      "value": 26.859511291988,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -434203,6 +436361,19 @@
       "source_sheet": "AS",
       "indicator": "su4",
       "value": 23.5659481855882,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "su4",
+      "value": 23.1031835608169,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -436808,6 +438979,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "su4",
+      "value": 31.3828126312412,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -439403,6 +441587,19 @@
       "source_sheet": "LI",
       "indicator": "su4",
       "value": 28.4685944563158,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "su4",
+      "value": 26.7010289914427,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -442008,6 +444205,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "su4",
+      "value": 20.5208316219883,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -444603,6 +446813,19 @@
       "source_sheet": "VA",
       "indicator": "su4",
       "value": 23.8650001855173,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "su4",
+      "value": 24.7471590723418,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -447208,6 +449431,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "tasa_presion_laboral",
+      "value": 12.5203994034114,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -449803,6 +452039,19 @@
       "source_sheet": "AR",
       "indicator": "tasa_presion_laboral",
       "value": 19.0344521837268,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "tasa_presion_laboral",
+      "value": 20.1446126919269,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -452408,6 +454657,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "tasa_presion_laboral",
+      "value": 8.84022406846662,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -455003,6 +457265,19 @@
       "source_sheet": "AT",
       "indicator": "tasa_presion_laboral",
       "value": 20.4940971295883,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "tasa_presion_laboral",
+      "value": 20.1793247146165,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -457608,6 +459883,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "tasa_presion_laboral",
+      "value": 12.0446917080068,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -460203,6 +462491,19 @@
       "source_sheet": "BI",
       "indicator": "tasa_presion_laboral",
       "value": 17.8684168326345,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "tasa_presion_laboral",
+      "value": 18.5018475204244,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -462808,6 +465109,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "tasa_presion_laboral",
+      "value": 17.0097476828261,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -465403,6 +467717,19 @@
       "source_sheet": "LL",
       "indicator": "tasa_presion_laboral",
       "value": 12.0146181636358,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "tasa_presion_laboral",
+      "value": 12.0958690413586,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -468008,6 +470335,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "tasa_presion_laboral",
+      "value": 23.1538050970746,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -470603,6 +472943,19 @@
       "source_sheet": "MA",
       "indicator": "tasa_presion_laboral",
       "value": 14.9907727062573,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "tasa_presion_laboral",
+      "value": 15.6836967512362,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -473208,6 +475561,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "tasa_presion_laboral",
+      "value": 17.4726012738677,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -475803,6 +478169,19 @@
       "source_sheet": "RM",
       "indicator": "tasa_presion_laboral",
       "value": 18.8669719354398,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "tasa_presion_laboral",
+      "value": 18.4502298409688,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -478408,6 +480787,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "tasa_presion_laboral",
+      "value": 17.1477067332809,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -481003,6 +483395,19 @@
       "source_sheet": "M",
       "indicator": "tasa_presion_laboral",
       "value": 18.829097247357,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "tasa_presion_laboral",
+      "value": 18.8675947640072,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -483608,6 +486013,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "tasa_presion_laboral",
+      "value": 17.9063096748847,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -486203,6 +488621,19 @@
       "source_sheet": "NB",
       "indicator": "tasa_presion_laboral",
       "value": 22.5486945271094,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "tasa_presion_laboral",
+      "value": 22.6759280377746,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -488808,6 +491239,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "tasa_presion_laboral",
+      "value": 18.0447564927476,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -491403,6 +493847,19 @@
       "source_sheet": "TA",
       "indicator": "tasa_presion_laboral",
       "value": 17.6783320083838,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "tasa_presion_laboral",
+      "value": 18.1306286190408,
       "unit": "percent",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -494008,6 +496465,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "tasa_presion_laboral",
+      "value": 18.1458408278473,
+      "unit": "percent",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -496603,6 +499073,19 @@
       "source_sheet": "AN",
       "indicator": "tiempo_parcial_involuntario",
       "value": 13.4229621602932,
+      "unit": "thousand_persons",
+      "quality_code": "a",
+      "quality": "poco_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "antofagasta",
+      "sex": "total",
+      "source_sheet": "AN",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 14.7491439469594,
       "unit": "thousand_persons",
       "quality_code": "a",
       "quality": "poco_fiable"
@@ -499208,6 +501691,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "araucania",
+      "sex": "total",
+      "source_sheet": "AR",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 59.6287902761203,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -501803,6 +504299,19 @@
       "source_sheet": "AP",
       "indicator": "tiempo_parcial_involuntario",
       "value": 2.32309004868915,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "arica_parinacota",
+      "sex": "total",
+      "source_sheet": "AP",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 2.5789104115029,
       "unit": "thousand_persons",
       "quality_code": "b",
       "quality": "no_fiable"
@@ -504408,6 +506917,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "atacama",
+      "sex": "total",
+      "source_sheet": "AT",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 13.0046013537547,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -507003,6 +509525,19 @@
       "source_sheet": "AI",
       "indicator": "tiempo_parcial_involuntario",
       "value": 3.62150571492451,
+      "unit": "thousand_persons",
+      "quality_code": "a",
+      "quality": "poco_fiable"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "aysen",
+      "sex": "total",
+      "source_sheet": "AI",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 3.20216806080804,
       "unit": "thousand_persons",
       "quality_code": "a",
       "quality": "poco_fiable"
@@ -509608,6 +512143,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "biobio",
+      "sex": "total",
+      "source_sheet": "BI",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 45.7897100759312,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -512203,6 +514751,19 @@
       "source_sheet": "CO",
       "indicator": "tiempo_parcial_involuntario",
       "value": 45.2961643655703,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "coquimbo",
+      "sex": "total",
+      "source_sheet": "CO",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 40.624829580971,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -514808,6 +517369,19 @@
       "quality": "poco_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_lagos",
+      "sex": "total",
+      "source_sheet": "LL",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 17.2127894573555,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -517403,6 +519977,19 @@
       "source_sheet": "LR",
       "indicator": "tiempo_parcial_involuntario",
       "value": 25.4604262170056,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "los_rios",
+      "sex": "total",
+      "source_sheet": "LR",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 24.0647369517699,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -520008,6 +522595,19 @@
       "quality": "no_fiable"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "magallanes",
+      "sex": "total",
+      "source_sheet": "MA",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 3.71677274652917,
+      "unit": "thousand_persons",
+      "quality_code": "b",
+      "quality": "no_fiable"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -522603,6 +525203,19 @@
       "source_sheet": "ML",
       "indicator": "tiempo_parcial_involuntario",
       "value": 40.4953872365598,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "maule",
+      "sex": "total",
+      "source_sheet": "ML",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 34.4224253053209,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -525208,6 +527821,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "metropolitana",
+      "sex": "total",
+      "source_sheet": "RM",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 261.383568516279,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -527803,6 +530429,19 @@
       "source_sheet": "H",
       "indicator": "tiempo_parcial_involuntario",
       "value": 312.744228737965,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "hombre",
+      "source_sheet": "H",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 303.503616876266,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -530408,6 +533047,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "mujer",
+      "source_sheet": "M",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 366.819376315634,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -533003,6 +535655,19 @@
       "source_sheet": "AS",
       "indicator": "tiempo_parcial_involuntario",
       "value": 681.650888051322,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nacional",
+      "sex": "total",
+      "source_sheet": "AS",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 670.3229931919,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -535608,6 +538273,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "nuble",
+      "sex": "total",
+      "source_sheet": "NB",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 25.3560280228336,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -538203,6 +540881,19 @@
       "source_sheet": "LI",
       "indicator": "tiempo_parcial_involuntario",
       "value": 38.5910654515652,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "ohiggins",
+      "sex": "total",
+      "source_sheet": "LI",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 35.6179991444903,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
@@ -540808,6 +543499,19 @@
       "quality": "sin_advertencia"
     },
     {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "tarapaca",
+      "sex": "total",
+      "source_sheet": "TA",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 14.3942516456231,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
       "period": "2010-02",
       "anio": 2010,
       "trimestre_movil": "Ene - Mar",
@@ -543403,6 +546107,19 @@
       "source_sheet": "VA",
       "indicator": "tiempo_parcial_involuntario",
       "value": 69.045965060365,
+      "unit": "thousand_persons",
+      "quality_code": null,
+      "quality": "sin_advertencia"
+    },
+    {
+      "period": "2026-10",
+      "anio": 2026,
+      "trimestre_movil": "Sep - Nov",
+      "region": "valparaiso",
+      "sex": "total",
+      "source_sheet": "VA",
+      "indicator": "tiempo_parcial_involuntario",
+      "value": 74.5762676956513,
       "unit": "thousand_persons",
       "quality_code": null,
       "quality": "sin_advertencia"
