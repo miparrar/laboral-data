@@ -12,7 +12,7 @@ on:
       - "site/**"
       - ".github/workflows/update-data.yml"
   schedule:
-    - cron: "20 17 * * *"
+    - cron: "20 13 * * *"
   workflow_dispatch:
 
 permissions:
