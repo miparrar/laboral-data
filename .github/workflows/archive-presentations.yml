@@ -1,0 +1,25 @@
+name: Archive ENE presentations 2026
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/archive_presentations_2026.sh
+      - .github/workflows/archive-presentations.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/archive_presentations_2026.sh
+      - name: Commit official PDFs
+        run: |
+          git add docs/presentaciones/2026
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: archive official ENE presentations 2026"
+          git pull --rebase origin main
+          git push origin HEAD:main
