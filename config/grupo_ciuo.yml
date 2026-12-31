@@ -8,17 +8,17 @@
   ],
   "dimension_labels": {
     "occupation_group": {
-      "0": "Ocupaciones militares",
-      "1": "Directores y gerentes",
+      "1": "Directores, gerentes y administradores",
       "2": "Profesionales, científicos e intelectuales",
       "3": "Técnicos y profesionales de nivel medio",
       "4": "Personal de apoyo administrativo",
-      "5": "Trabajadores de servicios y vendedores",
-      "6": "Agricultores y trabajadores agropecuarios calificados",
-      "7": "Oficiales, operarios y artesanos",
-      "8": "Operadores de instalaciones y máquinas",
+      "5": "Trabajadores de los servicios y vendedores de comercios y mercados",
+      "6": "Agricultores y trabajadores calificados agropecuarios, forestales y pesqueros",
+      "7": "Artesanos y operarios de oficios",
+      "8": "Operadores de instalaciones, maquinas y ensambladores",
       "9": "Ocupaciones elementales",
-      "10": "Otros no identificados"
+      "10": "Otros no identificados",
+      "11": "No sabe / No responde [2]"
     }
   },
   "groups": [
@@ -103,8 +103,85 @@
           "sex": "total"
         }
       },
-      "columns": []
+      "columns": [
+        {
+          "indicator": "ocupados",
+          "value_column": 6,
+          "header": "Directores, gerentes y administradores",
+          "flag_column": 5,
+          "occupation_group": "1"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 8,
+          "header": "Profesionales, científicos e intelectuales",
+          "flag_column": 7,
+          "occupation_group": "2"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 10,
+          "header": "Técnicos y profesionales de nivel medio",
+          "flag_column": 9,
+          "occupation_group": "3"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 12,
+          "header": "Personal de apoyo administrativo",
+          "flag_column": 11,
+          "occupation_group": "4"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 14,
+          "header": "Trabajadores de los servicios y vendedores de comercios y mercados",
+          "flag_column": 13,
+          "occupation_group": "5"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 16,
+          "header": "Agricultores y trabajadores calificados agropecuarios, forestales y pesqueros",
+          "flag_column": 15,
+          "occupation_group": "6"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 18,
+          "header": "Artesanos y operarios de oficios",
+          "flag_column": 17,
+          "occupation_group": "7"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 20,
+          "header": "Operadores de instalaciones, maquinas y ensambladores",
+          "flag_column": 19,
+          "occupation_group": "8"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 22,
+          "header": "Ocupaciones elementales",
+          "flag_column": 21,
+          "occupation_group": "9"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 24,
+          "header": "Otros no identificados",
+          "flag_column": 23,
+          "occupation_group": "10"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 26,
+          "header": "No sabe / No responde [2]",
+          "flag_column": 25,
+          "occupation_group": "11"
+        }
+      ]
     }
-  ],
-  "discover_ciuo": true
+  ]
 }
