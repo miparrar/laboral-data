@@ -21,6 +21,7 @@ class CompactAPI(unittest.TestCase):
         (self.v1 / "series").mkdir(parents=True)
         self.id = "indicadores_principales_edad"
         self.key = self.id + "/tasa_desocupacion/nacional/total/65+"
+        self.series_id = "tasa_desocupacion.nacional.total.edad_65_mas"
         self.meta = {
             "indicator": "tasa_desocupacion", "region": "nacional", "sex": "total",
             "age_group": "65+", "source_sheet": "65-Más", "unit": "percent",
@@ -49,7 +50,8 @@ class CompactAPI(unittest.TestCase):
         self.dataset = {
             **self.shared, "path": "series/" + self.id + ".json",
             "series": [self.series], "observations": len(self.rows),
-            "indicators": [{"id": "tasa_desocupacion", "unit": "percent"}],
+            "indicators": [{"id": "tasa_desocupacion", "unit": "percent",
+                            "label": "Tasa de desocupación"}],
         }
         source = {**self.shared, "source": "INE", "observations": self.rows}
         (self.v1 / self.dataset["path"]).write_text(json.dumps(source), encoding="utf-8")
@@ -65,12 +67,19 @@ class CompactAPI(unittest.TestCase):
         self.assertEqual(catalog["series_count"], 1)
         self.assertEqual(catalog["observation_count"], 3)
         path = catalog["series"][0]["path"]
-        self.assertEqual(path, "series/" + self.key + ".json")
+        self.assertEqual(path, "series/" + self.series_id + ".json")
         data = api.read_json(self.v2 / path)
-        self.assertEqual(data["series_id"], self.key)
-        self.assertEqual(data["age_group"], "65+")
-        self.assertEqual(data["source_sheet"], "65-Más")
-        self.assertEqual(data["source_sha256"], "a" * 64)
+        self.assertEqual(set(data), {"series_id", "label", "observations"})
+        self.assertEqual(data["series_id"], self.series_id)
+        self.assertEqual(data["label"], "Tasa de desocupación — Nacional, ambos sexos, 65 años o más")
+        self.assertEqual(catalog["series"][0]["age_group"], "65+")
+        self.assertEqual(catalog["series"][0]["origin"], {
+            "source_id": self.id, "sheet": "65-Más",
+            "value_column": "D", "flag_column": "C",
+        })
+        sources = api.read_json(self.v2 / catalog["sources_path"])
+        self.assertEqual(sources["sources"][0]["source_sha256"], "a" * 64)
+        self.assertNotIn("datasets", catalog)
         self.assertEqual(data["observations"], [
             {"period": "2026-08", "value": 9.80675321234567},
             {"period": "2026-09", "value": 0, "flag": "b"},
@@ -109,12 +118,59 @@ class CompactAPI(unittest.TestCase):
         api.build(self.v1, self.v2)
         path = self.v2 / "series" / self.key
         stale = path.with_name("stale.json")
+        stale.parent.mkdir(parents=True, exist_ok=True)
         stale.write_text("{}", encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "desactualizada"):
             api.build(self.v1, self.v2, check=True)
         api.build(self.v1, self.v2)
         self.assertFalse(stale.exists())
         api.build(self.v1, self.v2, check=True)
+
+    def test_canonical_names(self):
+        cases = [
+            ({}, "tasa_desocupacion.nacional.total"),
+            ({"sex": "hombre"}, "tasa_desocupacion.nacional.hombre"),
+            ({"region": "metropolitana"}, "tasa_desocupacion.metropolitana.total"),
+            ({"age_group": "15-24"}, "tasa_desocupacion.nacional.total.edad_15_24"),
+            ({"indicator": "ocupados", "branch": "construccion"},
+             "ocupados.nacional.total.rama_construccion"),
+            ({"adjustment": "sa"}, "tasa_desocupacion.nacional.total.sa"),
+        ]
+        base = {"indicator": "tasa_desocupacion", "region": "nacional", "sex": "total"}
+        for dims, expected in cases:
+            self.assertEqual(api.canonical_id({**base, **dims}), expected)
+        self.assertEqual(api.canonical_id({**base, "dataset": "otro", "source_sheet": "AS"}),
+                         cases[0][1])
+
+    def test_source_move_does_not_change_series_id(self):
+        self.fixture()
+        before = api.payloads(self.v1)
+        old_id = self.id
+        self.id = "tabulado_nuevo"
+        self.key = self.key.replace(old_id, self.id)
+        self.series["series_key"] = self.key
+        self.shared["id"] = self.id
+        self.fixture()
+        after = api.payloads(self.v1)
+        path = "series/" + self.series_id + ".json"
+        self.assertEqual(before[path], after[path])
+        self.assertEqual(after["catalog.json"]["series"][0]["origin"]["source_id"], self.id)
+
+    def test_duplicate_canonical_id_rejected_across_sources(self):
+        self.fixture()
+        catalog = api.read_json(self.v1 / "catalog.json")
+        duplicate = json.loads(json.dumps(catalog["datasets"][0]))
+        new_id = "otro_tabulado"
+        duplicate["id"] = new_id
+        duplicate["path"] = "series/" + new_id + ".json"
+        duplicate["series"][0]["series_key"] = self.key.replace(self.id, new_id)
+        data = api.read_json(self.v1 / self.dataset["path"])
+        data["id"] = new_id
+        (self.v1 / duplicate["path"]).write_text(json.dumps(data), encoding="utf-8")
+        catalog["datasets"].append(duplicate)
+        (self.v1 / "catalog.json").write_text(json.dumps(catalog), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Identificador canónico duplicado"):
+            api.build(self.v1, self.v2)
 
     def test_dimension_mismatch_rejected(self):
         self.rows[0]["source_sheet"] = "H"

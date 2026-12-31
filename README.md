@@ -20,22 +20,54 @@ Todas las series incluyen trimestre móvil y notas de calidad. Los indicadores r
 
 ## API v2: una historia por serie
 
-Además de conservar la API v1 por tabulado, la v2 publica un archivo por
-serie estadística exacta (indicador y todas sus dimensiones). El catálogo
-[api/v2/catalog.json](https://miparrar.github.io/laboral-data/api/v2/catalog.json)
-incluye una entrada por serie con `series_id`, `path` y su metadata; los
-metadatos del tabulado y las definiciones están en `datasets`.
+La identidad de una serie es estadística y no depende del tabulado, la hoja
+o la columna que utiliza el INE. La API v1 por tabulado se conserva.
 
-Ejemplo real del endpoint de desocupación nacional:
+- [`api/v2/catalog.json`](https://miparrar.github.io/laboral-data/api/v2/catalog.json):
+  catálogo de conceptos y series estadísticas, con dimensiones, unidad,
+  frecuencia, cobertura, ajuste estacional y referencia al origen.
+- [`api/v2/sources.json`](https://miparrar.github.io/laboral-data/api/v2/sources.json):
+  inventario de archivos oficiales, URLs, SHA-256 y versión de procesamiento.
+  La entrada `origin` de cada serie en el catálogo identifica la fuente,
+  hoja, columna de valores y columna de flags.
+- `api/v2/series/<series_id>.json`: historias con sólo identificador,
+  etiqueta legible y observaciones.
 
-[api/v2/series/indicadores_principales/tasa_desocupacion/nacional/total.json](https://miparrar.github.io/laboral-data/api/v2/series/indicadores_principales/tasa_desocupacion/nacional/total.json)
+### Nomenclatura
 
-Cada historia contiene una cabecera con dimensiones, unidad, frecuencia y
-la procedencia original (archivo, URL, SHA-256, hoja y columnas Excel).
-Dentro de `observations` sólo se publica:
+`indicador.territorio.sexo[.edad_<tramo>][.rama_<actividad>][.sa]`
+
+Los códigos de indicador y territorio son los ya definidos por la API v1.
+El sexo es `total`, `hombre` o `mujer`. Si una dimensión no está desagregada
+no se agrega un sufijo. El ajuste original es implícito; `.sa` se reserva
+para una serie efectivamente ajustada estacionalmente. Actualmente no se
+publican series desestacionalizadas. No se crean combinaciones artificiales.
+
+| Identificador | Cobertura |
+| --- | --- |
+| `tasa_desocupacion.nacional.total` | Nacional, ambos sexos |
+| `tasa_desocupacion.nacional.hombre` | Nacional, hombres |
+| `tasa_desocupacion.metropolitana.total` | Región Metropolitana, ambos sexos |
+| `tasa_desocupacion.nacional.total.edad_15_24` | Nacional, 15–24 años |
+| `tasa_desocupacion.nacional.total.edad_65_mas` | Nacional, 65 años o más |
+| `ocupados.nacional.total.rama_construccion` | Nacional, construcción |
+
+El catálogo define una identidad única por concepto, territorio, sexo,
+edad, rama y ajuste. Si dos fuentes produjeran la misma identidad,
+la transformación falla: no elige silenciosamente entre duplicados.
+Cambiar el archivo de procedencia no cambia el identificador de la serie.
+
+Ejemplo de [desocupación nacional](https://miparrar.github.io/laboral-data/api/v2/series/tasa_desocupacion.nacional.total.json)
+(se muestra sólo la última observación):
 
 ```json
-{"period":"2026-10","value":9.65636950742317}
+{
+  "series_id": "tasa_desocupacion.nacional.total",
+  "label": "Tasa de desocupación — Nacional, ambos sexos",
+  "observations": [
+    {"period":"2026-10","value":9.65636950742317}
+  ]
+}
 ```
 
 `period` es el mes central del trimestre móvil, en formato `YYYY-MM`.
@@ -43,7 +75,7 @@ El campo `flag` sólo se incluye si existe una nota en la fuente (`a` o `b`);
 `value: null` indica un valor ausente. No se redondean ni imputan estimaciones.
 
 ```r
-url <- "https://miparrar.github.io/laboral-data/api/v2/series/indicadores_principales/tasa_desocupacion/nacional/total.json"
+url <- "https://miparrar.github.io/laboral-data/api/v2/series/tasa_desocupacion.nacional.total.json"
 historia <- jsonlite::fromJSON(url)
 tibble::as_tibble(historia$observations)
 ```
@@ -51,8 +83,10 @@ tibble::as_tibble(historia$observations)
 La transformación usa únicamente los JSON v1 ya validados y la biblioteca
 estándar de Python. `make api-v2` regenera la v2 sin volver al INE;
 `make update` regenera ambas versiones. La validación exige correspondencia
-unívoca de series, períodos, valores, flags y trazabilidad, y detecta
-historias obsoletas. Los clientes de v1 no requieren cambios.
+unívoca de series, períodos, valores, flags y trazabilidad. Las rutas antiguas
+de la v2 por tabulado se reemplazan por las rutas canónicas; la API v1
+permanece intacta. El catálogo declara `schema_version: 3` para distinguir
+esta revisión de la estructura v2 anterior.
 
 ## Metadatos y análisis posibles
 

@@ -9,11 +9,100 @@ import json
 import math
 import re
 from collections import defaultdict
+from copy import deepcopy
 from pathlib import Path
 
 DIMENSIONS = ("indicator", "region", "sex", "age_group", "branch")
 PERIOD = re.compile(r"^[0-9]{4}-(0[1-9]|1[0-2])$")
 SEGMENT = re.compile(r"^[a-z0-9_+\-]+$")
+
+
+# Los códigos territoriales son los ya utilizados por la API; las etiquetas
+# son únicamente de presentación y no intervienen en la identidad.
+REGION_LABELS = {
+    "nacional": "Nacional", "arica_parinacota": "Arica y Parinacota",
+    "tarapaca": "Tarapacá", "antofagasta": "Antofagasta", "atacama": "Atacama",
+    "coquimbo": "Coquimbo", "valparaiso": "Valparaíso",
+    "metropolitana": "Región Metropolitana", "ohiggins": "O’Higgins",
+    "maule": "Maule", "nuble": "Ñuble", "biobio": "Biobío",
+    "araucania": "La Araucanía", "los_rios": "Los Ríos", "los_lagos": "Los Lagos",
+    "aysen": "Aysén", "magallanes": "Magallanes",
+}
+SEX_LABELS = {"total": "ambos sexos", "hombre": "hombres", "mujer": "mujeres"}
+CODE = re.compile(r"^[a-z0-9_]+$")
+
+
+def canonical_id(series):
+    """Identidad semántica: nunca depende del archivo, tabulado u hoja."""
+    parts = [series[key] for key in ("indicator", "region", "sex")]
+    if not all(isinstance(part, str) and CODE.fullmatch(part) for part in parts):
+        raise ValueError(f"Identificador inválido: {parts}")
+    if series["region"] not in REGION_LABELS or series["sex"] not in SEX_LABELS:
+        raise ValueError(f"Dimensión territorial o sexo desconocidos: {parts}")
+    age = series.get("age_group")
+    if age:
+        if re.fullmatch(r"[0-9]+-[0-9]+", age):
+            parts.append("edad_" + age.replace("-", "_"))
+        elif re.fullmatch(r"[0-9]+\+", age):
+            parts.append("edad_" + age[:-1] + "_mas")
+        else:
+            raise ValueError(f"Tramo etario no reconocido: {age}")
+    branch = series.get("branch")
+    if branch:
+        if not isinstance(branch, str) or not CODE.fullmatch(branch):
+            raise ValueError(f"Rama no reconocida: {branch}")
+        parts.append("rama_" + branch)
+    adjustment = series.get("adjustment", "original")
+    if adjustment == "sa":
+        parts.append("sa")
+    elif adjustment != "original":
+        raise ValueError(f"Ajuste no reconocido: {adjustment}")
+    return ".".join(parts)
+
+
+def merge_indicators(datasets):
+    """Un concepto por indicador; integra capacidades de todos sus desgloses."""
+    concepts = {}
+    for dataset in datasets:
+        for spec in dataset["indicators"]:
+            key = spec["id"]
+            if key not in concepts:
+                concepts[key] = deepcopy(spec)
+                continue
+            concept = concepts[key]
+            if spec["unit"] != concept["unit"]:
+                raise ValueError(f"Unidades incompatibles para {key}")
+            if spec.get("definition") and concept.get("definition") and (
+                    spec["definition"] != concept["definition"]):
+                raise ValueError(f"Definiciones incompatibles para {key}")
+            if spec.get("definition") and not concept.get("definition"):
+                concept["definition"] = spec["definition"]
+            aliases = list(concept.get("aliases", [])) + list(spec.get("aliases", []))
+            if spec["label"] != concept["label"]:
+                aliases.append(spec["label"])
+            if aliases:
+                concept["aliases"] = list(dict.fromkeys(aliases))
+            if spec.get("analysis"):
+                analysis = concept.setdefault("analysis", deepcopy(spec["analysis"]))
+                if analysis["measurement_type"] != spec["analysis"]["measurement_type"]:
+                    raise ValueError(f"Medidas incompatibles para {key}")
+                for field in ("allowed", "warnings"):
+                    analysis[field] = list(dict.fromkeys(
+                        analysis.get(field, []) + spec["analysis"].get(field, [])))
+    return concepts
+
+
+def series_label(series, indicator, branch_labels):
+    details = [REGION_LABELS[series["region"]], SEX_LABELS[series["sex"]]]
+    age = series.get("age_group")
+    if age:
+        details.append(age[:-1] + " años o más" if age.endswith("+")
+                       else age.replace("-", "–") + " años")
+    if series.get("branch"):
+        details.append(branch_labels[series["branch"]])
+    if series.get("adjustment") == "sa":
+        details.append("desestacionalizada")
+    return indicator["label"] + " — " + ", ".join(details)
 
 
 def read_json(path):
@@ -64,8 +153,9 @@ def observation(row):
 def payloads(v1):
     """Genera el catálogo y una historia por clave estadística; valida cobertura."""
     catalog = read_json(v1 / "catalog.json")
-    datasets, index, result = [], [], {}
+    sources, index, result = [], [], {}
     total_observations = 0
+    concepts = merge_indicators(catalog['datasets'])
 
     for dataset in catalog["datasets"]:
         dataset_id = dataset["id"]
@@ -85,17 +175,22 @@ def payloads(v1):
         if len(source["observations"]) != dataset["observations"]:
             raise ValueError(f"Cantidad de observaciones inconsistente: {dataset_id}")
 
-        # Las definiciones y procedencia compartida se conservan por tabulado.
-        metadata = {k: v for k, v in dataset.items()
-                    if k not in ("path", "series", "quality_codes")}
-        metadata["source"] = source["source"]
-        datasets.append(metadata)
+        # El archivo de origen es una entidad separada del concepto estadístico.
+        sources.append({
+            "source_id": dataset_id, "title": dataset.get("title", dataset_id),
+            "source": source["source"], "source_file": source["source_file"],
+            "source_url": source["source_url"], "source_sha256": source["source_sha256"],
+            **{k: dataset[k] for k in ("build_sha256", "parser_version") if k in dataset},
+        })
+        branch_labels = {b["id"]: b["label"] for b in
+                         (dataset.get("dimension_labels") or {}).get("branch", [])}
 
         for series in dataset["series"]:
-            series_id = series["series_key"]
-            if identity(dataset_id, series) != series_id:
-                raise ValueError(f"Dimensiones inconsistentes: {series_id}")
-            rows = groups[series_id]
+            source_key = series["series_key"]
+            if identity(dataset_id, series) != source_key:
+                raise ValueError(f"Dimensiones inconsistentes: {source_key}")
+            series_id = canonical_id(series)
+            rows = groups[source_key]
             for row in rows:
                 for key in (*DIMENSIONS, "unit", "source_sheet"):
                     if row.get(key) != series.get(key):
@@ -114,25 +209,37 @@ def payloads(v1):
 
             path = "series/" + series_id + ".json"
             if path in result:
-                raise ValueError(f"Ruta de serie duplicada: {path}")
-            header = {"schema_version": 2, "series_id": series_id, "dataset": dataset_id}
-            header.update({k: series[k] for k in DIMENSIONS if series.get(k) is not None})
-            header.update({
-                "unit": series["unit"], "frequency": source["frequency"],
-                "source": source["source"], "source_file": source["source_file"],
-                "source_url": source["source_url"], "source_sha256": source["source_sha256"],
-                "source_sheet": series["source_sheet"],
-                "note_column": series["note_column"], "value_column": series["value_column"],
-            })
-            result[path] = {**header, "observations": observations}
+                raise ValueError(f"Identificador canónico duplicado: {series_id}")
+            concept = concepts[series["indicator"]]
+            if series["unit"] != concept["unit"]:
+                raise ValueError(f"Unidad de serie incompatible: {series_id}")
+            label = series_label(series, concept, branch_labels)
+            result[path] = {
+                "series_id": series_id, "label": label, "observations": observations,
+            }
             index.append({
-                "series_id": series_id, "dataset": dataset_id, "path": path,
-                **{k: v for k, v in series.items() if k != "series_key"}
+                "series_id": series_id, "label": label, "path": path,
+                **{k: series[k] for k in DIMENSIONS if series.get(k) is not None},
+                "unit": series["unit"], "frequency": source["frequency"],
+                "adjustment": series.get("adjustment", "original"),
+                "first_period": series["first_period"], "last_period": series["last_period"],
+                "first_valid_period": series["first_valid_period"],
+                "last_valid_period": series["last_valid_period"],
+                "observations": series["observations"],
+                "valid_observations": series["valid_observations"],
+                "origin": {
+                    "source_id": dataset_id, "sheet": series["source_sheet"],
+                    "value_column": series["value_column"], "flag_column": series["note_column"],
+                },
             })
             total_observations += len(observations)
 
+    result["sources.json"] = {
+        "schema_version": 1, "updated_at": catalog["updated_at"],
+        "sources": sorted(sources, key=lambda item: item["source_id"]),
+    }
     result["catalog.json"] = {
-        "schema_version": 2,
+        "schema_version": 3,
         "updated_at": catalog["updated_at"],
         "period_definition": "central_month_of_rolling_quarter",
         "flags": {
@@ -142,7 +249,9 @@ def payloads(v1):
         "flag_absent": "Sin nota de advertencia en la fuente; value=null indica ausencia de dato.",
         "series_count": len(index),
         "observation_count": total_observations,
-        "datasets": datasets,
+        "sources_path": "sources.json",
+        "analysis_note": "Las comparaciones requieren series con las dimensiones correspondientes.",
+        "indicators": sorted(concepts.values(), key=lambda item: item["id"]),
         "series": sorted(index, key=lambda s: s["series_id"]),
     }
     return result
@@ -165,7 +274,7 @@ def build(v1=Path("api/v1"), v2=Path("api/v2"), check=False):
             target.write_bytes(outputs[path])
         for path in sorted(stale):
             (v2 / path).unlink()
-    print(f"API v2: {len(outputs)-1} series; {len(changed)} archivos a modificar; "
+    print(f"API v2: {len(outputs)-2} series; {len(changed)} archivos a modificar; "
           f"{len(stale)} obsoletos; {'validada' if check else 'generada'}.")
 
 
