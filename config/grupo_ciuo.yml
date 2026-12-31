@@ -1,0 +1,110 @@
+{
+  "indicators": [
+    {
+      "id": "ocupados",
+      "label": "Población ocupada",
+      "unit": "thousand_persons"
+    }
+  ],
+  "dimension_labels": {
+    "occupation_group": {
+      "0": "Ocupaciones militares",
+      "1": "Directores y gerentes",
+      "2": "Profesionales, científicos e intelectuales",
+      "3": "Técnicos y profesionales de nivel medio",
+      "4": "Personal de apoyo administrativo",
+      "5": "Trabajadores de servicios y vendedores",
+      "6": "Agricultores y trabajadores agropecuarios calificados",
+      "7": "Oficiales, operarios y artesanos",
+      "8": "Operadores de instalaciones y máquinas",
+      "9": "Ocupaciones elementales",
+      "10": "Otros no identificados"
+    }
+  },
+  "groups": [
+    {
+      "header_row": 6,
+      "unit_row": 7,
+      "sheets": {
+        "AS": {
+          "region": "nacional",
+          "sex": "total"
+        },
+        "H": {
+          "region": "nacional",
+          "sex": "hombre"
+        },
+        "M": {
+          "region": "nacional",
+          "sex": "mujer"
+        },
+        "AP": {
+          "region": "arica_parinacota",
+          "sex": "total"
+        },
+        "TA": {
+          "region": "tarapaca",
+          "sex": "total"
+        },
+        "AN": {
+          "region": "antofagasta",
+          "sex": "total"
+        },
+        "AT": {
+          "region": "atacama",
+          "sex": "total"
+        },
+        "CO": {
+          "region": "coquimbo",
+          "sex": "total"
+        },
+        "VA": {
+          "region": "valparaiso",
+          "sex": "total"
+        },
+        "RM": {
+          "region": "metropolitana",
+          "sex": "total"
+        },
+        "LI": {
+          "region": "ohiggins",
+          "sex": "total"
+        },
+        "ML": {
+          "region": "maule",
+          "sex": "total"
+        },
+        "NB": {
+          "region": "nuble",
+          "sex": "total"
+        },
+        "BI": {
+          "region": "biobio",
+          "sex": "total"
+        },
+        "AR": {
+          "region": "araucania",
+          "sex": "total"
+        },
+        "LR": {
+          "region": "los_rios",
+          "sex": "total"
+        },
+        "LL": {
+          "region": "los_lagos",
+          "sex": "total"
+        },
+        "AI": {
+          "region": "aysen",
+          "sex": "total"
+        },
+        "MA": {
+          "region": "magallanes",
+          "sex": "total"
+        }
+      },
+      "columns": []
+    }
+  ],
+  "discover_ciuo": true
+}

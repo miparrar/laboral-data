@@ -2,6 +2,7 @@
 mapped_normalize <- function(x) stringr::str_squish(as.character(x))
 
 mapped_process <- function(path, config) {
+  if (isTRUE(config$discover_ciuo)) config <- mapped_ciuo_config(path, config)
   expected <- unlist(lapply(config$groups, function(g) names(g$sheets)), use.names = FALSE)
   available <- readxl::excel_sheets(path)
   if (anyDuplicated(expected) || !setequal(available[-1L], expected)) {
@@ -60,6 +61,7 @@ mapped_process <- function(path, config) {
           value_multiplier = scale, value = value * scale,
           education_level = col$education_level,
           occupational_status = col$occupational_status,
+          occupation_group = col$occupation_group,
           adjustment = if (is.null(col$adjustment)) "original" else col$adjustment,
           quality_code = flag,
           quality = dplyr::case_when(missing ~ "sin_dato", is.na(flag) ~ "sin_advertencia",
@@ -67,7 +69,7 @@ mapped_process <- function(path, config) {
       })
     })
   })
-  dims <- intersect(c("indicator", "region", "sex", "education_level", "occupational_status",
+  dims <- intersect(c("indicator", "region", "sex", "education_level", "occupational_status", "occupation_group",
                       "adjustment", "period"), names(result))
   if (anyDuplicated(result[dims])) stop("Claves duplicadas en ", basename(path))
   result
@@ -91,4 +93,33 @@ mapped_inventory <- function(data, dims) {
     )
   if (any(result$origins != 1L)) stop("Origen ambiguo de una serie")
   dplyr::select(result, -"origins")
+}
+
+# Discover official CIUO headers; fail closed on unrecognized categories.
+mapped_ciuo_config <- function(path, config) {
+  g <- config$groups[[1L]]
+  raw <- readxl::read_excel(path, sheet = names(g$sheets)[1L], col_names = FALSE, col_types = "text", n_max = 12, .name_repair = "minimal")
+  h <- which(mapped_normalize(raw[[1L]]) == "Año" & mapped_normalize(raw[[2L]]) == "Trimestre")
+  stopifnot(length(h) == 1L)
+  headers <- mapped_normalize(unlist(raw[h, ], use.names = FALSE))
+  units <- mapped_normalize(unlist(raw[h+1L, ], use.names = FALSE))
+  norm <- function(x) tolower(iconv(x, to = "ASCII//TRANSLIT"))
+  patterns <- c("directores|gerentes", "profesionales|cientificos", "tecnicos", "administrativo", "servicios.*vendedores|vendedores", "agricultores|agropecuarios", "artesanos|oficios", "operadores", "elementales", "no identific|sin clasifica|no sabe|no responde", "fuerzas armadas|militares")
+  codes <- c(as.character(1:10), "0")
+  cols <- list()
+  for (j in which(!is.na(units) & units == "en miles")) {
+    k <- if (j > 1L && identical(units[j-1L], "nota")) j-1L else j
+    header <- headers[k]
+    if (is.na(header)) stop("CIUO sin encabezado")
+    if (grepl("^total|^ocupados|^poblacion ocupada", norm(header))) next
+    hit <- which(vapply(patterns, function(p) grepl(p, norm(header)), logical(1)))
+    if (length(hit) != 1L) stop("Grupo CIUO desconocido: ", header)
+    cols[[length(cols)+1L]] <- list(indicator="ocupados", value_column=j, flag_column=if(k != j) k else NULL, header=header, occupation_group=codes[hit])
+  }
+  stopifnot(length(cols) >= 9L, !anyDuplicated(vapply(cols, function(x) x$occupation_group, character(1))))
+  g$header_row <- h
+  g$unit_row <- h+1L
+  g$columns <- cols
+  config$groups <- list(g)
+  config
 }

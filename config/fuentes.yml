@@ -74,3 +74,11 @@ sources:
     legacy_v1: false
     frequency: "rolling_quarter"
     source: "Instituto Nacional de Estadísticas (Chile)"
+  grupo_ciuo:
+    name: "Personas ocupadas por grupo de ocupación CIUO-08"
+    url: "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/grupo.xlsx?sfvrsn=79103402_208"
+    file: "grupo.xlsx"
+    parser: "columnas_mapeadas_v2"
+    legacy_v1: false
+    frequency: "rolling_quarter"
+    source: "Instituto Nacional de Estadísticas (Chile)"

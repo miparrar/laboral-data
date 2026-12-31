@@ -9,7 +9,7 @@
   los_rios = "Los Ríos", los_lagos = "Los Lagos", aysen = "Aysén",
   magallanes = "Magallanes")
 .v2_sexes <- c(total = "ambos sexos", hombre = "hombres", mujer = "mujeres")
-.v2_dims <- c("indicator", "region", "sex", "age_group", "branch", "education_level", "occupational_status")
+.v2_dims <- c("indicator", "region", "sex", "age_group", "branch", "education_level", "occupational_status", "occupation_group")
 .v2_period <- "^[0-9]{4}-(0[1-9]|1[0-2])$"
 
 v2_id <- function(x) {
@@ -40,6 +40,10 @@ v2_id <- function(x) {
     if (!grepl("^[a-z0-9_]+$", x$occupational_status)) stop("CISO inválida.")
     parts <- c(parts, paste0("ciso_", x$occupational_status))
   }
+  if (!is.null(x$occupation_group)) {
+    if (!grepl("^[0-9]+$", x$occupation_group)) stop("CIUO inválido.")
+    parts <- c(parts, paste0("ciuo_", x$occupation_group))
+  }
   adjustment <- if (is.null(x$adjustment)) "original" else x$adjustment
   if (identical(adjustment, "sa")) {
     parts <- c(parts, "sa")
@@ -62,7 +66,7 @@ v2_label <- function(x, concept, branches, dimension_labels = list()) {
     if (is.null(branch)) stop("Rama sin etiqueta: ", x$branch, call. = FALSE)
     details <- c(details, branch)
   }
-  for (dim in c("education_level", "occupational_status")) {
+  for (dim in c("education_level", "occupational_status", "occupation_group")) {
     if (!is.null(x[[dim]])) {
       label <- dimension_labels[[dim]][[x[[dim]]]]
       if (is.null(label)) stop("Dimensión sin etiqueta: ", dim)
