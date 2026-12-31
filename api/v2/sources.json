@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-30T23:37:31Z",
+  "sources": [
+    {
+      "source_id": "complementarios",
+      "title": "Indicadores complementarios a la tasa de desocupación ENE",
+      "source": "Instituto Nacional de Estadísticas (Chile)",
+      "source_file": "complementarios.xlsx",
+      "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/complementarios.xlsx?sfvrsn=513dfbba_203",
+      "source_sha256": "8b649a6a7049a0aa15731357fbc2f7843ac412c3579aa30f3ca50c656a9849b6",
+      "build_sha256": "95776c6f983ab4fe40ce65c3f993eaf2f99f37dfad044ec3f4bf0e93d5636ab7",
+      "parser_version": 6
+    },
+    {
+      "source_id": "horas",
+      "title": "Indicadores relacionados con horas trabajadas ENE",
+      "source": "Instituto Nacional de Estadísticas (Chile)",
+      "source_file": "horas.xlsx",
+      "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/horas.xlsx?sfvrsn=d294ce0e_205",
+      "source_sha256": "df05d9769ba4f2e50c9293595cd2e7d75184e7e82771999bd0ca8c5abf925e33",
+      "build_sha256": "95776c6f983ab4fe40ce65c3f993eaf2f99f37dfad044ec3f4bf0e93d5636ab7",
+      "parser_version": 6
+    },
+    {
+      "source_id": "indicadores_principales",
+      "title": "Indicadores principales ENE",
+      "source": "Instituto Nacional de Estadísticas (Chile)",
+      "source_file": "indicadores_principales.xlsx",
+      "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales.xlsx",
+      "source_sha256": "5517df85bece11d4f547a8aac603caa2ecf8207036d295671407dc03867d6984",
+      "build_sha256": "95776c6f983ab4fe40ce65c3f993eaf2f99f37dfad044ec3f4bf0e93d5636ab7",
+      "parser_version": 6
+    },
+    {
+      "source_id": "indicadores_principales_edad",
+      "title": "Indicadores principales ENE por tramo de edad",
+      "source": "Instituto Nacional de Estadísticas (Chile)",
+      "source_file": "indicadores_principales_edad.xlsx",
+      "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_edad.xlsx?sfvrsn=3fc0d55f_36",
+      "source_sha256": "19257cfc2eebee3dd4c48bcb834b97b74f41799be96aa867102d94ae5b3f1a74",
+      "build_sha256": "95776c6f983ab4fe40ce65c3f993eaf2f99f37dfad044ec3f4bf0e93d5636ab7",
+      "parser_version": 6
+    },
+    {
+      "source_id": "rama",
+      "title": "Personas ocupadas por rama de actividad económica",
+      "source": "Instituto Nacional de Estadísticas (Chile)",
+      "source_file": "rama.xlsx",
+      "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/rama.xlsx?sfvrsn=23a76b12_214",
+      "source_sha256": "5fc5d3af45b755231c62830a977ad9277a0207bb87084573476f78603bd6fcdc",
+      "build_sha256": "95776c6f983ab4fe40ce65c3f993eaf2f99f37dfad044ec3f4bf0e93d5636ab7",
+      "parser_version": 6
+    }
+  ]
+}
