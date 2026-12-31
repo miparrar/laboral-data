@@ -1,0 +1,29 @@
+name: Inspect Inadecuacion educativa workbook
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/inspect-inadecuacion.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::readxl
+            any::purrr
+            any::jsonlite
+      - run: |
+          curl -fL --retry 3 'https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/estadisticas-experimentales/inadecuacion/inadecuacion_educacion_tramo_edad.xlsx?sfvrsn=96b113e1_45' -o inadecuacion.xlsx
+          Rscript scripts/inspect_tabulado.R inadecuacion.xlsx inventario.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inadecuacion-inventory
+          path: inventario.json
