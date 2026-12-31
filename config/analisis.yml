@@ -40,6 +40,8 @@ dimension_analyses:
   sex: brecha_por_sexo
   age_group: comparacion_etaria
   branch: comparacion_ramas
+  education_level: comparacion_educativa
+  occupational_status: comparacion_situacion_ocupacional
 indicators:
   tasa_desocupacion:
     definition: "Personas desocupadas divididas por fuerza de trabajo, multiplicado por 100."
@@ -48,3 +50,5 @@ indicators:
     definition: "Personas ocupadas sobre población en edad de trabajar, multiplicado por 100."
   tasa_participacion:
     definition: "Fuerza de trabajo sobre población en edad de trabajar, multiplicado por 100."
+  tasa_ocupacion_informal:
+    definition: "Personas ocupadas informales sobre el total de personas ocupadas, multiplicado por 100; medición oficial vigente desde 2020 según 21.ª CIET."

@@ -1,0 +1,171 @@
+{
+  "indicators": [
+    {
+      "id": "ocupados",
+      "label": "Población ocupada",
+      "unit": "thousand_persons"
+    }
+  ],
+  "dimension_labels": {
+    "occupational_status": {
+      "independientes": "Independientes (Total)",
+      "empleadores": "Empleadores/as",
+      "cuenta_propia": "Trabajadores/as por cuenta propia",
+      "dependientes": "Dependientes (Total)",
+      "contratistas_dependientes": "Contratistas dependientes",
+      "asalariados_privados": "Asalariados/as (Sector privado)",
+      "asalariados_publicos": "Asalariados/as (Sector público)",
+      "servicio_domestico": "Personal de servicio doméstico",
+      "familiares_no_remunerados": "Familiares no remunerados"
+    }
+  },
+  "groups": [
+    {
+      "header_row": 6,
+      "unit_row": 7,
+      "sheets": {
+        "AS": {
+          "region": "nacional",
+          "sex": "total"
+        },
+        "H": {
+          "region": "nacional",
+          "sex": "hombre"
+        },
+        "M": {
+          "region": "nacional",
+          "sex": "mujer"
+        },
+        "AP": {
+          "region": "arica_parinacota",
+          "sex": "total"
+        },
+        "TA": {
+          "region": "tarapaca",
+          "sex": "total"
+        },
+        "AN": {
+          "region": "antofagasta",
+          "sex": "total"
+        },
+        "AT": {
+          "region": "atacama",
+          "sex": "total"
+        },
+        "CO": {
+          "region": "coquimbo",
+          "sex": "total"
+        },
+        "VA": {
+          "region": "valparaiso",
+          "sex": "total"
+        },
+        "RM": {
+          "region": "metropolitana",
+          "sex": "total"
+        },
+        "LI": {
+          "region": "ohiggins",
+          "sex": "total"
+        },
+        "ML": {
+          "region": "maule",
+          "sex": "total"
+        },
+        "NB": {
+          "region": "nuble",
+          "sex": "total"
+        },
+        "BI": {
+          "region": "biobio",
+          "sex": "total"
+        },
+        "AR": {
+          "region": "araucania",
+          "sex": "total"
+        },
+        "LR": {
+          "region": "los_rios",
+          "sex": "total"
+        },
+        "LL": {
+          "region": "los_lagos",
+          "sex": "total"
+        },
+        "AI": {
+          "region": "aysen",
+          "sex": "total"
+        },
+        "MA": {
+          "region": "magallanes",
+          "sex": "total"
+        }
+      },
+      "columns": [
+        {
+          "indicator": "ocupados",
+          "value_column": 6,
+          "header": "Independientes (Total) [2]",
+          "flag_column": 5,
+          "occupational_status": "independientes"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 8,
+          "header": "Empleadores/as",
+          "flag_column": 7,
+          "occupational_status": "empleadores"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 10,
+          "header": "Trabajadores/as por cuenta propia",
+          "flag_column": 9,
+          "occupational_status": "cuenta_propia"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 12,
+          "header": "Dependientes (Total) [3]",
+          "flag_column": 11,
+          "occupational_status": "dependientes"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 14,
+          "header": "Contratistas dependientes",
+          "flag_column": 13,
+          "occupational_status": "contratistas_dependientes"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 16,
+          "header": "Asalariados/as (Sector privado)",
+          "flag_column": 15,
+          "occupational_status": "asalariados_privados"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 18,
+          "header": "Asalariados/as (Sector público) [4]",
+          "flag_column": 17,
+          "occupational_status": "asalariados_publicos"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 20,
+          "header": "Personal de servicio doméstico [5]",
+          "flag_column": 19,
+          "occupational_status": "servicio_domestico"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 22,
+          "header": "Familiares no remunerados [6]",
+          "flag_column": 21,
+          "occupational_status": "familiares_no_remunerados"
+        }
+      ]
+    }
+  ]
+}

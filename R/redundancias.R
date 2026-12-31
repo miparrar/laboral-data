@@ -4,7 +4,7 @@
 # por rama. Los tramos de edad son dimensiones distintas, no duplicaciones.
 
 .laboral_clave <- c("indicator", "unit", "period", "region", "sex",
-                    "age_group", "branch")
+                    "age_group", "branch", "education_level", "occupational_status", "adjustment")
 
 .laboral_preparar_redundancias <- function(datasets) {
   if (is.null(names(datasets)) || any(!nzchar(names(datasets)))) {
@@ -22,6 +22,9 @@
     }
     if (!"age_group" %in% names(datos)) datos$age_group <- NA_character_
     if (!"branch" %in% names(datos)) datos$branch <- NA_character_
+    if (!"education_level" %in% names(datos)) datos$education_level <- NA_character_
+    if (!"occupational_status" %in% names(datos)) datos$occupational_status <- NA_character_
+    if (!"adjustment" %in% names(datos)) datos$adjustment <- "original"
 
     datos |>
       dplyr::mutate(
@@ -81,7 +84,8 @@ laboral_resumen_redundancias <- function(datasets, tolerancia = 0.05) {
 laboral_depurar_redundancias <- function(
   datasets,
   prioridad = c("indicadores_principales", "complementarios", "horas",
-                "rama", "indicadores_principales_edad")
+                "rama", "indicadores_principales_edad", "ajuste_estacional",
+                "ocupados_cine", "desocupados_cine", "categoria_ciso", "informalidad")
 ) {
   faltantes <- setdiff(names(datasets), prioridad)
   if (length(faltantes)) {

@@ -17,6 +17,7 @@ schedule:
 
 test-v2:
 	$(RSCRIPT) tests/test_api_v2.R
+	$(RSCRIPT) tests/test_tabulados_mapeados.R
 
 test: test-v2
 	$(RSCRIPT) scripts/build_schedule.R --check

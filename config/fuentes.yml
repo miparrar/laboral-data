@@ -34,3 +34,43 @@ sources:
     parser: "tabulado_pares_rama_v1"
     frequency: "rolling_quarter"
     source: "Instituto Nacional de Estadísticas (Chile)"
+  ajuste_estacional:
+    name: "Tasas y niveles con ajuste estacional"
+    url: "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/ajuste_estacional.xlsx?sfvrsn=617886e6_111"
+    file: "ajuste_estacional.xlsx"
+    parser: "columnas_mapeadas_v2"
+    legacy_v1: false
+    frequency: "rolling_quarter"
+    source: "Instituto Nacional de Estadísticas (Chile)"
+  ocupados_cine:
+    name: "Personas ocupadas por nivel educativo CINE 2011"
+    url: "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/ocupados_cine.xlsx?sfvrsn=33c01b4e_40"
+    file: "ocupados_cine.xlsx"
+    parser: "columnas_mapeadas_v2"
+    legacy_v1: false
+    frequency: "rolling_quarter"
+    source: "Instituto Nacional de Estadísticas (Chile)"
+  desocupados_cine:
+    name: "Personas desocupadas por nivel educativo CINE 2011"
+    url: "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/desocupados_cine.xlsx?sfvrsn=ceb51857_45"
+    file: "desocupados_cine.xlsx"
+    parser: "columnas_mapeadas_v2"
+    legacy_v1: false
+    frequency: "rolling_quarter"
+    source: "Instituto Nacional de Estadísticas (Chile)"
+  categoria_ciso:
+    name: "Personas ocupadas por situación en la ocupación CISO-18"
+    url: "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/categoria_ciso.xlsx?sfvrsn=ca29b1b6_16"
+    file: "categoria_ciso.xlsx"
+    parser: "columnas_mapeadas_v2"
+    legacy_v1: false
+    frequency: "rolling_quarter"
+    source: "Instituto Nacional de Estadísticas (Chile)"
+  informalidad:
+    name: "Indicadores oficiales de informalidad laboral CISO-18"
+    url: "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_ciso_tasas.xlsx?sfvrsn=491c2de2_5"
+    file: "informalidad_ciso_tasas.xlsx"
+    parser: "columnas_mapeadas_v2"
+    legacy_v1: false
+    frequency: "rolling_quarter"
+    source: "Instituto Nacional de Estadísticas (Chile)"

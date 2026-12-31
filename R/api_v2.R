@@ -9,7 +9,7 @@
   los_rios = "Los Ríos", los_lagos = "Los Lagos", aysen = "Aysén",
   magallanes = "Magallanes")
 .v2_sexes <- c(total = "ambos sexos", hombre = "hombres", mujer = "mujeres")
-.v2_dims <- c("indicator", "region", "sex", "age_group", "branch")
+.v2_dims <- c("indicator", "region", "sex", "age_group", "branch", "education_level", "occupational_status")
 .v2_period <- "^[0-9]{4}-(0[1-9]|1[0-2])$"
 
 v2_id <- function(x) {
@@ -31,6 +31,15 @@ v2_id <- function(x) {
     if (!grepl("^[a-z0-9_]+$", x$branch)) stop("Rama inválida.", call. = FALSE)
     parts <- c(parts, paste0("rama_", x$branch))
   }
+  if (!is.null(x$education_level)) {
+    if (!x$education_level %in% c("0", "1", "2", "3", "4", "5", "6", "9"))
+      stop("Nivel CINE inválido.", call. = FALSE)
+    parts <- c(parts, paste0("cine_", x$education_level))
+  }
+  if (!is.null(x$occupational_status)) {
+    if (!grepl("^[a-z0-9_]+$", x$occupational_status)) stop("CISO inválida.")
+    parts <- c(parts, paste0("ciso_", x$occupational_status))
+  }
   adjustment <- if (is.null(x$adjustment)) "original" else x$adjustment
   if (identical(adjustment, "sa")) {
     parts <- c(parts, "sa")
@@ -40,7 +49,7 @@ v2_id <- function(x) {
   paste(parts, collapse = ".")
 }
 
-v2_label <- function(x, concept, branches) {
+v2_label <- function(x, concept, branches, dimension_labels = list()) {
   details <- c(unname(.v2_regions[x$region]), unname(.v2_sexes[x$sex]))
   if (!is.null(x$age_group)) {
     age <- x$age_group
@@ -52,6 +61,13 @@ v2_label <- function(x, concept, branches) {
     branch <- branches[[x$branch]]
     if (is.null(branch)) stop("Rama sin etiqueta: ", x$branch, call. = FALSE)
     details <- c(details, branch)
+  }
+  for (dim in c("education_level", "occupational_status")) {
+    if (!is.null(x[[dim]])) {
+      label <- dimension_labels[[dim]][[x[[dim]]]]
+      if (is.null(label)) stop("Dimensión sin etiqueta: ", dim)
+      details <- c(details, label)
+    }
   }
   if (identical(x$adjustment, "sa")) details <- c(details, "desestacionalizada")
   paste0(concept$label, " — ", paste(details, collapse = ", "))
@@ -169,7 +185,8 @@ v2_validate <- function(root = "api/v2") {
     if (!identical(v2_id(meta), id) || !meta$indicator %in% indicator_ids ||
         !meta$origin$source_id %in% source_ids ||
         !all(c("sheet", "value_column", "flag_column") %in% names(meta$origin)) ||
-        any(!nzchar(unlist(meta$origin[c("sheet", "value_column", "flag_column")])))) {
+        any(!nzchar(unlist(meta$origin[c("sheet", "value_column")]))) ||
+        (!is.null(meta$origin$flag_column) && !nzchar(meta$origin$flag_column))) {
       stop("Metadata de serie inválida: ", id, call. = FALSE)
     }
     history <- jsonlite::fromJSON(file.path(root, meta$path), simplifyVector = FALSE)
@@ -184,7 +201,7 @@ v2_validate <- function(root = "api/v2") {
           length(setdiff(names(obs), c("period", "value", "flag"))) ||
           !grepl(.v2_period, obs$period) ||
           (!is.null(obs$value) && (!is.numeric(obs$value) || !is.finite(obs$value))) ||
-          ("flag" %in% names(obs) && (is.null(obs$flag) || !obs$flag %in% c("a", "b")))) {
+          ("flag" %in% names(obs) && (is.null(meta$origin$flag_column) || is.null(obs$flag) || !obs$flag %in% c("a", "b")))) {
         stop("Observación publicada inválida: ", id, call. = FALSE)
       }
     }
@@ -236,10 +253,12 @@ ip_publish_v2 <- function(datasets, root = "api/v2",
       source_file = entry$source_file, source_url = entry$source_url,
       source_sha256 = entry$hash, build_sha256 = entry$build_sha256,
       parser_version = 6L, first_period = min(data$period), last_period = max(data$period))
+    if (!is.null(config$methodology)) sources[[id]]$methodology <- config$methodology
     branches <- stats::setNames(lapply(config$indicators, function(x) x$label),
       vapply(config$indicators, function(x) x$id, character(1)))
-    dims <- intersect(.v2_dims, names(data))
-    inventory <- ip_series_catalogo(data, config, id)
+    dims <- intersect(c(.v2_dims, "adjustment"), names(data))
+    inventory <- if ("value_column" %in% names(data)) mapped_inventory(data, dims) else
+      ip_series_catalogo(data, config, id)
     groups <- data |>
       dplyr::group_by(dplyr::across(dplyr::all_of(dims))) |>
       dplyr::group_nest(.key = "rows")
@@ -254,17 +273,20 @@ ip_publish_v2 <- function(datasets, root = "api/v2",
       if (is.null(concept) || !identical(meta$unit, concept$unit)) {
         stop("Concepto o unidad inconsistente: ", series_id, call. = FALSE)
       }
-      label <- v2_label(meta, concept, branches)
+      label <- v2_label(meta, concept, branches, config$dimension_labels)
       relative <- paste0("series/", series_id, ".json")
       obs <- v2_observations(inventory$rows[[i]])
       v2_write_history(file.path(stage, relative), series_id, label, obs)
       index[[series_id]] <- c(list(series_id = series_id, label = label, path = relative),
         meta[intersect(.v2_dims, names(meta))],
-        list(unit = meta$unit, frequency = "rolling_quarter", adjustment = "original"),
+        list(unit = meta$unit, frequency = "rolling_quarter", adjustment = if (is.null(meta$adjustment)) "original" else meta$adjustment),
         meta[c("first_period", "last_period", "first_valid_period",
                "last_valid_period", "observations", "valid_observations")],
         list(origin = list(source_id = id, sheet = meta$source_sheet,
                            value_column = meta$value_column, flag_column = meta$note_column)))
+      if (!is.null(meta$value_multiplier) && meta$value_multiplier != 1) {
+        index[[series_id]]$origin$value_multiplier <- meta$value_multiplier
+      }
       total <- total + length(obs)
     }
   }

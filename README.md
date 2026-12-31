@@ -35,13 +35,14 @@ o la columna que utiliza el INE. La API v1 por tabulado se conserva.
 
 ### Nomenclatura
 
-`indicador.territorio.sexo[.edad_<tramo>][.rama_<actividad>][.sa]`
+`indicador.territorio.sexo[.edad_<tramo>][.rama_<actividad>][.cine_<nivel>][.ciso_<situacion>][.sa]`
 
 Los códigos de indicador y territorio son los ya definidos por la API v1.
 El sexo es `total`, `hombre` o `mujer`. Si una dimensión no está desagregada
 no se agrega un sufijo. El ajuste original es implícito; `.sa` se reserva
-para una serie efectivamente ajustada estacionalmente. Actualmente no se
-publican series desestacionalizadas. No se crean combinaciones artificiales.
+para una serie efectivamente ajustada estacionalmente. Se publican las series ajustadas oficiales del INE. No se crean combinaciones artificiales.
+
+Nuevas fuentes publicadas únicamente en v2: ajuste estacional (4 indicadores por sexo nacional), ocupados y desocupados por CINE 2011, ocupados por situación CISO-18 e informalidad oficial (serie desde 2020, no empalmable con la antigua medición). Los niveles ajustados se expresan en miles de personas; el multiplicador queda declarado en `origin`. Ejemplos: `tasa_desocupacion.nacional.total.sa`, `ocupados.nacional.total.cine_4`, `ocupados.nacional.total.ciso_asalariados_privados`, `tasa_ocupacion_informal.nacional.total`.
 
 | Identificador | Cobertura |
 | --- | --- |

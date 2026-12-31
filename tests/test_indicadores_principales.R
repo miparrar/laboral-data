@@ -132,7 +132,7 @@ if (file.exists(rama_path)) {
 
 # Contrato de publicación: un catálogo con inventario por serie.
 catalog <- jsonlite::fromJSON("api/v1/catalog.json", simplifyVector = FALSE)
-sources <- names(yaml::read_yaml("config/fuentes.yml")$sources)
+sources <- names(Filter(function(x) !identical(x$legacy_v1, FALSE), yaml::read_yaml("config/fuentes.yml")$sources))
 catalog_ids <- vapply(catalog$datasets, function(x) x$id, character(1))
 stopifnot(identical(catalog$schema_version, 2L), setequal(catalog_ids, sources))
 for (id in sources) {

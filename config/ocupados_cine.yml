@@ -1,0 +1,163 @@
+{
+  "indicators": [
+    {
+      "id": "ocupados",
+      "label": "Población ocupada",
+      "unit": "thousand_persons"
+    }
+  ],
+  "dimension_labels": {
+    "education_level": {
+      "0": "Menos que educación primaria",
+      "1": "Educación primaria",
+      "2": "Educación secundaria",
+      "3": "Educación terciaria de ciclo corto",
+      "4": "Grado de educación terciaria o equivalente",
+      "5": "Nivel de maestría, especialización o equivalente",
+      "6": "Nivel de doctorado o equivalente",
+      "9": "Sin clasificación"
+    }
+  },
+  "groups": [
+    {
+      "header_row": 6,
+      "unit_row": 7,
+      "sheets": {
+        "AS": {
+          "region": "nacional",
+          "sex": "total"
+        },
+        "H": {
+          "region": "nacional",
+          "sex": "hombre"
+        },
+        "M": {
+          "region": "nacional",
+          "sex": "mujer"
+        },
+        "AP": {
+          "region": "arica_parinacota",
+          "sex": "total"
+        },
+        "TA": {
+          "region": "tarapaca",
+          "sex": "total"
+        },
+        "AN": {
+          "region": "antofagasta",
+          "sex": "total"
+        },
+        "AT": {
+          "region": "atacama",
+          "sex": "total"
+        },
+        "CO": {
+          "region": "coquimbo",
+          "sex": "total"
+        },
+        "VA": {
+          "region": "valparaiso",
+          "sex": "total"
+        },
+        "RM": {
+          "region": "metropolitana",
+          "sex": "total"
+        },
+        "LI": {
+          "region": "ohiggins",
+          "sex": "total"
+        },
+        "ML": {
+          "region": "maule",
+          "sex": "total"
+        },
+        "NB": {
+          "region": "nuble",
+          "sex": "total"
+        },
+        "BI": {
+          "region": "biobio",
+          "sex": "total"
+        },
+        "AR": {
+          "region": "araucania",
+          "sex": "total"
+        },
+        "LR": {
+          "region": "los_rios",
+          "sex": "total"
+        },
+        "LL": {
+          "region": "los_lagos",
+          "sex": "total"
+        },
+        "AI": {
+          "region": "aysen",
+          "sex": "total"
+        },
+        "MA": {
+          "region": "magallanes",
+          "sex": "total"
+        }
+      },
+      "columns": [
+        {
+          "indicator": "ocupados",
+          "value_column": 6,
+          "header": "CINE 0: Menos que educación primaria",
+          "flag_column": 5,
+          "education_level": "0"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 8,
+          "header": "CINE 1: Educación primaria",
+          "flag_column": 7,
+          "education_level": "1"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 10,
+          "header": "CINE 2: Educación secundaria",
+          "flag_column": 9,
+          "education_level": "2"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 12,
+          "header": "CINE 3: Educación terciaria de ciclo corto",
+          "flag_column": 11,
+          "education_level": "3"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 14,
+          "header": "CINE 4: Grado de educación terciaria o equivalente",
+          "flag_column": 13,
+          "education_level": "4"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 16,
+          "header": "CINE 5: Nivel de maestría, especialización o equivalente",
+          "flag_column": 15,
+          "education_level": "5"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 18,
+          "header": "CINE 6: Nivel de doctorado o equivalente",
+          "flag_column": 17,
+          "education_level": "6"
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 20,
+          "header": "CINE 9: Sin clasificación",
+          "flag_column": 19,
+          "education_level": "9"
+        }
+      ]
+    }
+  ]
+}

@@ -2,12 +2,14 @@
 source("R/indicadores_principales.R")
 source("R/redundancias.R")
 source("R/api_v2.R")
+source("R/tabulados_mapeados.R")
 
 sources <- yaml::read_yaml("config/fuentes.yml")$sources
+legacy_ids <- names(Filter(function(x) !identical(x$legacy_v1, FALSE), sources))
 # La publicación se reconstruye también cuando cambian políticas o código,
 # aunque los archivos originales del INE mantengan su SHA-256.
 build_files <- c(
-  "R/indicadores_principales.R", "R/redundancias.R", "R/api_v2.R", "scripts/update_data.R",
+  "R/indicadores_principales.R", "R/redundancias.R", "R/api_v2.R", "R/tabulados_mapeados.R", "scripts/update_data.R", "config/fuentes.yml",
   "config/analisis.yml", paste0("config/", names(sources), ".yml")
 )
 build_sha256 <- digest::digest(paste(vapply(build_files, function(path) {
@@ -42,7 +44,7 @@ datasets <- purrr::imap(sources, function(source, id) {
   list(path = path, config = cfg, source_url = source$url,
        hash = digest::digest(object = path, algo = "sha256", file = TRUE),
        title = source$name, source_file = source$file,
-       build_sha256 = build_sha256)
+       build_sha256 = build_sha256, parser = source$parser)
 })
 
 # El control de cambios depende exclusivamente de la publicación v2.
@@ -68,7 +70,7 @@ legacy_current <- TRUE
 if (legacy) {
   old_v1 <- tryCatch(jsonlite::fromJSON("api/v1/catalog.json", simplifyVector = FALSE)$datasets,
                     error = function(e) list())
-  legacy_current <- purrr::every(names(datasets), function(id) {
+  legacy_current <- purrr::every(legacy_ids, function(id) {
     matches(purrr::detect(old_v1, ~ identical(.x$id, id)), id) &&
       file.exists(file.path("api/v1/series", paste0(id, ".json")))
   })
@@ -79,7 +81,8 @@ if (!force && current && legacy_current) {
 }
 
 datasets <- purrr::imap(datasets, function(entry, id) {
-  entry$data <- ip_process(entry$path, entry$config)
+  entry$data <- if (identical(entry$parser, "columnas_mapeadas_v2")) mapped_process(entry$path, entry$config) else
+    ip_process(entry$path, entry$config)
   message(id, ": ", nrow(entry$data), " estimaciones, ",
           dplyr::n_distinct(entry$data$period), " períodos, ",
           dplyr::n_distinct(paste(entry$data$region, entry$data$sex)), " coberturas")
@@ -117,5 +120,5 @@ message("Observaciones únicas por conjunto: ",
               collapse = ", "))
 
 if (force || !current) ip_publish_v2(datasets)
-if (legacy && (force || !legacy_current)) ip_publish(datasets)
+if (legacy && (force || !legacy_current)) ip_publish(datasets[legacy_ids])
 message("API v2 disponible en api/v2/; compatibilidad v1: ", legacy)

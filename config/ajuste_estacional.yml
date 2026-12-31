@@ -1,0 +1,93 @@
+{
+  "indicators": [
+    {
+      "id": "tasa_desocupacion",
+      "label": "Tasa de desocupación",
+      "unit": "percent"
+    },
+    {
+      "id": "fuerza_trabajo",
+      "label": "Fuerza de trabajo",
+      "unit": "thousand_persons"
+    },
+    {
+      "id": "ocupados",
+      "label": "Población ocupada",
+      "unit": "thousand_persons"
+    },
+    {
+      "id": "desocupados",
+      "label": "Población desocupada (Total)",
+      "unit": "thousand_persons"
+    }
+  ],
+  "groups": [
+    {
+      "header_row": 6,
+      "unit_row": 7,
+      "sheets": {
+        "tasa_as": {
+          "region": "nacional",
+          "sex": "total"
+        },
+        "tasa_h": {
+          "region": "nacional",
+          "sex": "hombre"
+        },
+        "tasa_m": {
+          "region": "nacional",
+          "sex": "mujer"
+        }
+      },
+      "columns": [
+        {
+          "indicator": "tasa_desocupacion",
+          "value_column": 4,
+          "header": "Tasa ajustada",
+          "adjustment": "sa",
+          "source_unit": "en %"
+        }
+      ]
+    },
+    {
+      "header_row": 7,
+      "sheets": {
+        "niveles_as": {
+          "region": "nacional",
+          "sex": "total"
+        },
+        "niveles_h": {
+          "region": "nacional",
+          "sex": "hombre"
+        },
+        "niveles_m": {
+          "region": "nacional",
+          "sex": "mujer"
+        }
+      },
+      "columns": [
+        {
+          "indicator": "fuerza_trabajo",
+          "value_column": 6,
+          "header": "Fuerza de trabajo (Cifras ajustadas)",
+          "adjustment": "sa",
+          "scale": 0.001
+        },
+        {
+          "indicator": "ocupados",
+          "value_column": 7,
+          "header": "Personas ocupadas (Cifras ajustadas)",
+          "adjustment": "sa",
+          "scale": 0.001
+        },
+        {
+          "indicator": "desocupados",
+          "value_column": 8,
+          "header": "Personas desocupadas (Cifras ajustadas)",
+          "adjustment": "sa",
+          "scale": 0.001
+        }
+      ]
+    }
+  ]
+}
