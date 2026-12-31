@@ -18,6 +18,42 @@ La metadata se construye a partir de los tabulados originales y sus definiciones
 
 Todas las series incluyen trimestre móvil y notas de calidad. Los indicadores repetidos entre tabulados se publican una sola vez por período y cobertura estadística: la tasa de desocupación general, la fuerza de trabajo y los totales de ocupados y desocupados se consultan en **indicadores principales**. El total de ocupados por rama tampoco se duplica: el desglose por actividad permanece en **rama** y el total se obtiene desde principales. Los indicadores por edad se mantienen porque aportan un desglose diferente. `no_sabe_no_responde` no es una actividad económica. Consulta el [catálogo](https://miparrar.github.io/laboral-data/api/v1/catalog.json) para identificar indicadores, unidades, dimensiones y análisis admitidos.
 
+## API v2: una historia por serie
+
+Además de conservar la API v1 por tabulado, la v2 publica un archivo por
+serie estadística exacta (indicador y todas sus dimensiones). El catálogo
+[api/v2/catalog.json](https://miparrar.github.io/laboral-data/api/v2/catalog.json)
+incluye una entrada por serie con `series_id`, `path` y su metadata; los
+metadatos del tabulado y las definiciones están en `datasets`.
+
+Ejemplo real del endpoint de desocupación nacional:
+
+[api/v2/series/indicadores_principales/tasa_desocupacion/nacional/total.json](https://miparrar.github.io/laboral-data/api/v2/series/indicadores_principales/tasa_desocupacion/nacional/total.json)
+
+Cada historia contiene una cabecera con dimensiones, unidad, frecuencia y
+la procedencia original (archivo, URL, SHA-256, hoja y columnas Excel).
+Dentro de `observations` sólo se publica:
+
+```json
+{"period":"2026-10","value":9.65636950742317}
+```
+
+`period` es el mes central del trimestre móvil, en formato `YYYY-MM`.
+El campo `flag` sólo se incluye si existe una nota en la fuente (`a` o `b`);
+`value: null` indica un valor ausente. No se redondean ni imputan estimaciones.
+
+```r
+url <- "https://miparrar.github.io/laboral-data/api/v2/series/indicadores_principales/tasa_desocupacion/nacional/total.json"
+historia <- jsonlite::fromJSON(url)
+tibble::as_tibble(historia$observations)
+```
+
+La transformación usa únicamente los JSON v1 ya validados y la biblioteca
+estándar de Python. `make api-v2` regenera la v2 sin volver al INE;
+`make update` regenera ambas versiones. La validación exige correspondencia
+unívoca de series, períodos, valores, flags y trazabilidad, y detecta
+historias obsoletas. Los clientes de v1 no requieren cambios.
+
 ## Metadatos y análisis posibles
 
 El [catálogo](api/v1/catalog.json) es el único archivo de metadata: reúne el origen, la trazabilidad del procesamiento y el inventario de **series estadísticas**. Cada serie es una combinación única de indicador, región, sexo y, cuando corresponde, edad o rama. Identifica el tabulado del INE, la hoja y las columnas originales de valor y nota, junto con los períodos de inicio y término, cantidad de observaciones, unidad y estado de calidad. Las definiciones y reglas analíticas se conservan una sola vez por indicador.
