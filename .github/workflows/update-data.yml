@@ -92,10 +92,10 @@ jobs:
       - name: Download, normalize and validate
         if: github.event_name != 'schedule' || steps.calendar.outputs.due == 'true'
         run: |
-          make update
+          make update LEGACY_V1=--legacy-v1
           Rscript scripts/build_calendar.R
           make test
-          Rscript -e 'm <- jsonlite::fromJSON("api/v1/catalog.json"); stopifnot(setequal(m$datasets$id, names(yaml::read_yaml("config/fuentes.yml")$sources))); message("Publicación validada: ", paste(m$datasets$id, collapse = ", "))'
+          Rscript -e 'source("R/api_v2.R"); m <- v2_read(); ids <- vapply(m$sources$sources, function(x) x$source_id, character(1)); stopifnot(setequal(ids, names(yaml::read_yaml("config/fuentes.yml")$sources))); message("Publicación v2 validada: ", paste(ids, collapse = ", "))'
 
       - name: Require expected ENE period before publishing
         if: github.event_name == 'schedule' && steps.calendar.outputs.due == 'true'

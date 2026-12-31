@@ -39,7 +39,7 @@ jobs:
             any::digest
 
       - name: Regenerate API from INE sources
-        run: make update
+        run: make update LEGACY_V1=--legacy-v1
 
       - name: Test parser, client and deduplication
         run: make test

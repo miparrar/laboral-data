@@ -1,12 +1,13 @@
 #!/usr/bin/env Rscript
 source("R/indicadores_principales.R")
 source("R/redundancias.R")
+source("R/api_v2.R")
 
 sources <- yaml::read_yaml("config/fuentes.yml")$sources
 # La publicación se reconstruye también cuando cambian políticas o código,
 # aunque los archivos originales del INE mantengan su SHA-256.
 build_files <- c(
-  "R/indicadores_principales.R", "R/redundancias.R", "scripts/update_data.R",
+  "R/indicadores_principales.R", "R/redundancias.R", "R/api_v2.R", "scripts/update_data.R",
   "config/analisis.yml", paste0("config/", names(sources), ".yml")
 )
 build_sha256 <- digest::digest(paste(vapply(build_files, function(path) {
@@ -14,6 +15,9 @@ build_sha256 <- digest::digest(paste(vapply(build_files, function(path) {
 }, character(1)), collapse = "\n"), algo = "sha256")
 
 args <- commandArgs(trailingOnly = TRUE)
+legacy <- "--legacy-v1" %in% args
+local <- "--local" %in% args
+force <- "--force" %in% args
 # --input= se mantiene como alias histórico para indicadores_principales.
 input_args <- args[grepl("^--(input|[a-z_]+-input)=", args)]
 inputs <- stats::setNames(vector("list", length(sources)), names(sources))
@@ -29,7 +33,7 @@ dir.create("data_raw", recursive = TRUE, showWarnings = FALSE)
 
 datasets <- purrr::imap(sources, function(source, id) {
   path <- if (length(inputs[[id]])) inputs[[id]][[1L]] else file.path("data_raw", source$file)
-  if (!length(inputs[[id]])) {
+  if (!length(inputs[[id]]) && !local) {
     message("Descargando Excel desde INE: ", source$url)
     utils::download.file(source$url, path, mode = "wb", quiet = TRUE)
   }
@@ -41,21 +45,37 @@ datasets <- purrr::imap(sources, function(source, id) {
        build_sha256 = build_sha256)
 })
 
-catalog_path <- "api/v1/catalog.json"
-if (file.exists(catalog_path)) {
-  previous <- jsonlite::fromJSON(catalog_path, simplifyVector = FALSE)$datasets
-  unchanged <- purrr::every(names(datasets), function(id) {
-    old <- purrr::detect(previous, ~ identical(.x$id, id))
-    !is.null(old) &&
-      identical(old$source_sha256, datasets[[id]]$hash) &&
-      identical(old$parser_version, 6L) &&
-      identical(old$build_sha256, build_sha256) &&
+# El control de cambios depende exclusivamente de la publicación v2.
+previous <- tryCatch(v2_read(), error = function(e) NULL)
+matches <- function(old, id) {
+  !is.null(old) &&
+    identical(old$source_sha256, datasets[[id]]$hash) &&
+    identical(old$parser_version, 6L) &&
+    identical(old$build_sha256, build_sha256)
+}
+current <- !is.null(previous) &&
+  identical(previous$catalog$schema_version, 3L) &&
+  purrr::every(names(datasets), function(id) {
+    old <- purrr::detect(previous$sources$sources, ~ identical(.x$source_id, id))
+    matches(old, id) && !is.null(old$last_period)
+  }) &&
+  length(previous$catalog$series) > 0L &&
+  all(file.exists(file.path("api/v2", vapply(previous$catalog$series,
+    function(x) x$path, character(1)))))
+
+# La compatibilidad es una salida independiente y explícita.
+legacy_current <- TRUE
+if (legacy) {
+  old_v1 <- tryCatch(jsonlite::fromJSON("api/v1/catalog.json", simplifyVector = FALSE)$datasets,
+                    error = function(e) list())
+  legacy_current <- purrr::every(names(datasets), function(id) {
+    matches(purrr::detect(old_v1, ~ identical(.x$id, id)), id) &&
       file.exists(file.path("api/v1/series", paste0(id, ".json")))
   })
-  if (unchanged) {
-    message("Sin cambios en las fuentes (SHA-256 coincide); no se reescriben los JSON.")
-    quit(save = "no", status = 0L)
-  }
+}
+if (!force && current && legacy_current) {
+  message("Sin cambios en fuentes o procesamiento; no se reescriben los JSON.")
+  quit(save = "no", status = 0L)
 }
 
 datasets <- purrr::imap(datasets, function(entry, id) {
@@ -96,5 +116,6 @@ message("Observaciones únicas por conjunto: ",
         paste(vapply(datasets, function(x) nrow(x$data), integer(1)),
               collapse = ", "))
 
-ip_publish(datasets)
-message("API JSON generada en api/v1/ para: ", paste(names(datasets), collapse = ", "))
+if (force || !current) ip_publish_v2(datasets)
+if (legacy && (force || !legacy_current)) ip_publish(datasets)
+message("API v2 disponible en api/v2/; compatibilidad v1: ", legacy)

@@ -1,24 +1,24 @@
 RSCRIPT ?= Rscript
-PYTHON ?= python3
+LEGACY_V1 ?=
 
-.PHONY: deps update test audit schedule api-v2
+.PHONY: deps update test audit schedule api-v2 test-v2
 
 deps:
 	$(RSCRIPT) -e 'install.packages(c("readxl","dplyr","tidyr","purrr","stringr","tibble","jsonlite","yaml","digest"), repos="https://cloud.r-project.org")'
 
 update:
-	$(RSCRIPT) scripts/update_data.R
-	$(MAKE) api-v2
+	$(RSCRIPT) scripts/update_data.R $(LEGACY_V1)
 
 api-v2:
-	$(PYTHON) scripts/build_api_v2.py
+	$(RSCRIPT) scripts/update_data.R --local --force
 
 schedule:
 	$(RSCRIPT) scripts/build_schedule.R
 
-test:
-	$(PYTHON) -m unittest discover -s tests -p 'test_api_v2.py'
-	$(PYTHON) scripts/build_api_v2.py --check
+test-v2:
+	$(RSCRIPT) tests/test_api_v2.R
+
+test: test-v2
 	$(RSCRIPT) scripts/build_schedule.R --check
 	$(RSCRIPT) tests/test_calendario.R
 	$(RSCRIPT) tests/test_indicadores_principales.R

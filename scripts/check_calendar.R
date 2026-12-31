@@ -38,18 +38,14 @@ if (!nrow(eligible)) stop("No existe una publicación ENE anterior a la fecha ac
 
 expected <- max(eligible$periodo)
 sources <- names(yaml::read_yaml("config/fuentes.yml")$sources)
-catalog_path <- "api/v1/catalog.json"
-entries <- if (file.exists(catalog_path)) {
-  jsonlite::fromJSON(catalog_path, simplifyVector = FALSE)$datasets
-} else {
-  list()
-}
+source("R/api_v2.R")
+published <- tryCatch(v2_read(), error = function(e) NULL)
 due_by_source <- vapply(sources, function(id) {
-  entry <- purrr::detect(entries, ~ identical(.x$id, id))
-  is.null(entry) ||
-    is.null(entry$last_period) ||
-    entry$last_period < expected ||
-    !file.exists(file.path("api/v1/series", paste0(id, ".json")))
+  entry <- purrr::detect(published$sources$sources, ~ identical(.x$source_id, id))
+  series <- Filter(function(x) identical(x$origin$source_id, id), published$catalog$series)
+  is.null(entry) || is.null(entry$last_period) || entry$last_period < expected ||
+    !length(series) || !all(file.exists(file.path("api/v2",
+      vapply(series, function(x) x$path, character(1)))))
 }, logical(1))
 due <- any(due_by_source)
 out <- Sys.getenv("GITHUB_OUTPUT")

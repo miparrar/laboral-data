@@ -80,13 +80,15 @@ historia <- jsonlite::fromJSON(url)
 tibble::as_tibble(historia$observations)
 ```
 
-La transformación usa únicamente los JSON v1 ya validados y la biblioteca
-estándar de Python. `make api-v2` regenera la v2 sin volver al INE;
-`make update` regenera ambas versiones. La validación exige correspondencia
-unívoca de series, períodos, valores, flags y trazabilidad. Las rutas antiguas
-de la v2 por tabulado se reemplazan por las rutas canónicas; la API v1
-permanece intacta. El catálogo declara `schema_version: 3` para distinguir
-esta revisión de la estructura v2 anterior.
+El flujo principal es **Excel del INE → tibbles normalizados en R →
+API v2**. La lectura y la deduplicación se realizan una sola vez. El catálogo
+y cada historia se publican directamente desde esos datos, sin leer los JSON v1.
+La API v1 sólo se escribe como salida paralela de compatibilidad para los
+clientes existentes. `make update` publica exclusivamente v2; en CI se añade `LEGACY_V1=--legacy-v1` para mantener temporalmente la compatibilidad;
+`make api-v2` reconstruye v2 desde los Excel disponibles en `data_raw/` sin
+descargar ni depender de v1. Tanto el control de cambios como el calendario
+consultan v2. La validación comprueba identidad canónica, cobertura temporal,
+valores, flags y trazabilidad. El catálogo mantiene `schema_version: 3`.
 
 ## Metadatos y análisis posibles
 
