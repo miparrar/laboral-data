@@ -104,7 +104,7 @@ mapped_ciuo_config <- function(path, config) {
   headers <- mapped_normalize(unlist(raw[h, ], use.names = FALSE))
   units <- mapped_normalize(unlist(raw[h+1L, ], use.names = FALSE))
   norm <- function(x) tolower(iconv(x, to = "ASCII//TRANSLIT"))
-  patterns <- c("directores|gerentes", "profesionales|cientificos", "tecnicos", "administrativo", "servicios.*vendedores|vendedores", "agricultores|agropecuarios", "artesanos|oficios", "operadores", "elementales", "no identific|sin clasifica|no sabe|no responde", "fuerzas armadas|militares")
+  patterns <- c("directores|gerentes", "^(profesionales|cientificos)", "^tecnicos", "administrativo", "servicios.*vendedores|vendedores", "agricultores|agropecuarios", "^(oficiales|artesanos|operarios)|oficios", "operadores", "elementales", "no identific|sin clasifica|no sabe|no responde", "fuerzas armadas|militares")
   codes <- c(as.character(1:10), "0")
   cols <- list()
   for (j in which(!is.na(units) & units == "en miles")) {
