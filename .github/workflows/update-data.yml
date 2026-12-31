@@ -59,6 +59,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Una ejecución en cola puede corresponder a un commit anterior.
+          # Procesar siempre el main vigente al obtener el runner.
+          ref: main
           persist-credentials: true
 
       - uses: r-lib/actions/setup-r@v2
