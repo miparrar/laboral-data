@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T01:21:19Z",
+  "updated_at": "2026-12-31T02:45:55Z",
   "sources": [
     {
       "source_id": "ajuste_estacional",
@@ -9,7 +9,7 @@
       "source_file": "ajuste_estacional.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/ajuste_estacional.xlsx?sfvrsn=617886e6_111",
       "source_sha256": "2b73f86c030025423b1c7fd17a8c3f0480e2709222704173fd7f96e5488ae8c6",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
       "last_period": "2026-10"
@@ -21,7 +21,7 @@
       "source_file": "categoria_ciso.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/categoria_ciso.xlsx?sfvrsn=ca29b1b6_16",
       "source_sha256": "ccad145ac12489788e920712fff4c1241660e3dfde9675fa37efe8e904ba5c8d",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2020-02",
       "last_period": "2026-10"
@@ -33,7 +33,7 @@
       "source_file": "complementarios.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/complementarios.xlsx?sfvrsn=513dfbba_203",
       "source_sha256": "8b649a6a7049a0aa15731357fbc2f7843ac412c3579aa30f3ca50c656a9849b6",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
       "last_period": "2026-10"
@@ -45,9 +45,21 @@
       "source_file": "desocupados_cine.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/desocupados_cine.xlsx?sfvrsn=ceb51857_45",
       "source_sha256": "0c5022bb0de3d998cd06639a9190dc04a1648e37c09f68305f1215435d13edb5",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
+      "last_period": "2026-10"
+    },
+    {
+      "source_id": "grupo_ciuo",
+      "title": "Personas ocupadas por grupo de ocupación CIUO-08",
+      "source": "Instituto Nacional de Estadísticas (Chile)",
+      "source_file": "grupo.xlsx",
+      "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/grupo.xlsx?sfvrsn=79103402_208",
+      "source_sha256": "6ae931d0c0a7dfddd1b051a711c60e6a57a9ba79406fba3941036a95b8e44abb",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
+      "parser_version": 6,
+      "first_period": "2017-02",
       "last_period": "2026-10"
     },
     {
@@ -57,7 +69,7 @@
       "source_file": "horas.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/horas.xlsx?sfvrsn=d294ce0e_205",
       "source_sha256": "df05d9769ba4f2e50c9293595cd2e7d75184e7e82771999bd0ca8c5abf925e33",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
       "last_period": "2026-10"
@@ -69,7 +81,7 @@
       "source_file": "indicadores_principales.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales.xlsx",
       "source_sha256": "5517df85bece11d4f547a8aac603caa2ecf8207036d295671407dc03867d6984",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
       "last_period": "2026-10"
@@ -81,7 +93,7 @@
       "source_file": "indicadores_principales_edad.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_edad.xlsx?sfvrsn=3fc0d55f_36",
       "source_sha256": "19257cfc2eebee3dd4c48bcb834b97b74f41799be96aa867102d94ae5b3f1a74",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
       "last_period": "2026-10"
@@ -93,7 +105,7 @@
       "source_file": "informalidad_ciso_tasas.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_ciso_tasas.xlsx?sfvrsn=491c2de2_5",
       "source_sha256": "9161705593fb948a4118aca6b8a8420860e915a39b4692d7cde440820291d6a1",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2020-02",
       "last_period": "2026-10",
@@ -106,7 +118,7 @@
       "source_file": "ocupados_cine.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/ocupados_cine.xlsx?sfvrsn=33c01b4e_40",
       "source_sha256": "2d7135e1cff7db04a444db43d78535a8c0c38b3766a240906aaf28ed72ac12fa",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2010-02",
       "last_period": "2026-10"
@@ -118,7 +130,7 @@
       "source_file": "rama.xlsx",
       "source_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/rama.xlsx?sfvrsn=23a76b12_214",
       "source_sha256": "5fc5d3af45b755231c62830a977ad9277a0207bb87084573476f78603bd6fcdc",
-      "build_sha256": "4efc43b86c7137a513829e6fcd02c319f5687acb774ea4efc5a0da4ea37f7f1b",
+      "build_sha256": "9737c747b82bfb5e5ce95896f42bd37652cc75deda25752868bda61f4ef45d44",
       "parser_version": 6,
       "first_period": "2013-02",
       "last_period": "2026-10"
